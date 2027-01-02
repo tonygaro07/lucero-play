@@ -1,0 +1,2937 @@
+{
+  "models": {
+    "bld.animal_house.1": {
+      "file": "models/bld.animal_house.1.glb"
+    },
+    "bld.art_station.1": {
+      "file": "models/bld.art_station.1.glb"
+    },
+    "bld.atelier.1": {
+      "file": "models/bld.atelier.1.glb"
+    },
+    "bld.bandstand.1": {
+      "file": "models/bld.bandstand.1.glb"
+    },
+    "bld.boat_pier.1": {
+      "file": "models/bld.boat_pier.1.glb"
+    },
+    "bld.bookshop.1": {
+      "file": "models/bld.bookshop.1.glb"
+    },
+    "bld.butterfly_garden.1": {
+      "file": "models/bld.butterfly_garden.1.glb"
+    },
+    "bld.cafe.1": {
+      "file": "models/bld.cafe.1.glb"
+    },
+    "bld.cat_castle.1": {
+      "file": "models/bld.cat_castle.1.glb"
+    },
+    "bld.cat_castle.1.2": {
+      "file": "models/bld.cat_castle.1.2.glb"
+    },
+    "bld.cat_castle.1.3": {
+      "file": "models/bld.cat_castle.1.3.glb"
+    },
+    "bld.cat_corner.1": {
+      "file": "models/bld.cat_corner.1.glb"
+    },
+    "bld.cat_corner.2": {
+      "file": "models/bld.cat_corner.2.glb"
+    },
+    "bld.chicken_coop.1": {
+      "file": "models/bld.chicken_coop.1.glb"
+    },
+    "bld.cloud_2x2": {
+      "file": "models/bld.cloud_2x2.glb"
+    },
+    "bld.cloud_3x2": {
+      "file": "models/bld.cloud_3x2.glb"
+    },
+    "bld.cloud_3x3": {
+      "file": "models/bld.cloud_3x3.glb"
+    },
+    "bld.cloud_3x4": {
+      "file": "models/bld.cloud_3x4.glb"
+    },
+    "bld.cloud_4x2": {
+      "file": "models/bld.cloud_4x2.glb"
+    },
+    "bld.cloud_4x3": {
+      "file": "models/bld.cloud_4x3.glb"
+    },
+    "bld.cloud_4x4": {
+      "file": "models/bld.cloud_4x4.glb"
+    },
+    "bld.cloud_5x3": {
+      "file": "models/bld.cloud_5x3.glb"
+    },
+    "bld.cloud_5x4": {
+      "file": "models/bld.cloud_5x4.glb"
+    },
+    "bld.cloud_5x5": {
+      "file": "models/bld.cloud_5x5.glb"
+    },
+    "bld.cloud_6x2": {
+      "file": "models/bld.cloud_6x2.glb"
+    },
+    "bld.cloud_6x3": {
+      "file": "models/bld.cloud_6x3.glb"
+    },
+    "bld.cloud_6x4": {
+      "file": "models/bld.cloud_6x4.glb"
+    },
+    "bld.cloud_6x5": {
+      "file": "models/bld.cloud_6x5.glb"
+    },
+    "bld.cloud_6x6": {
+      "file": "models/bld.cloud_6x6.glb"
+    },
+    "bld.dance_floor.1": {
+      "file": "models/bld.dance_floor.1.glb"
+    },
+    "bld.dojo.1": {
+      "file": "models/bld.dojo.1.glb"
+    },
+    "bld.flower_shop.1": {
+      "file": "models/bld.flower_shop.1.glb"
+    },
+    "bld.flower_shop.2": {
+      "file": "models/bld.flower_shop.2.glb"
+    },
+    "bld.forge.1": {
+      "file": "models/bld.forge.1.glb"
+    },
+    "bld.fountain.1": {
+      "file": "models/bld.fountain.1.glb"
+    },
+    "bld.game_hall.1": {
+      "file": "models/bld.game_hall.1.glb"
+    },
+    "bld.great_tree.1": {
+      "file": "models/bld.great_tree.1.glb"
+    },
+    "bld.greenhouse.1": {
+      "file": "models/bld.greenhouse.1.glb"
+    },
+    "bld.ice_cream.1": {
+      "file": "models/bld.ice_cream.1.glb"
+    },
+    "bld.ice_rink.1": {
+      "file": "models/bld.ice_rink.1.glb"
+    },
+    "bld.karo_garden.1": {
+      "file": "models/bld.karo_garden.1.glb"
+    },
+    "bld.karo_house.1": {
+      "file": "models/bld.karo_house.1.glb"
+    },
+    "bld.karo_house.2": {
+      "file": "models/bld.karo_house.2.glb"
+    },
+    "bld.karo_house.3": {
+      "file": "models/bld.karo_house.3.glb"
+    },
+    "bld.karo_house.4": {
+      "file": "models/bld.karo_house.4.glb"
+    },
+    "bld.la_erudita.1": {
+      "file": "models/bld.la_erudita.1.glb"
+    },
+    "bld.la_erudita.2": {
+      "file": "models/bld.la_erudita.2.glb"
+    },
+    "bld.la_erudita.3": {
+      "file": "models/bld.la_erudita.3.glb"
+    },
+    "bld.lantern_tower.1": {
+      "file": "models/bld.lantern_tower.1.glb"
+    },
+    "bld.light_machine.1": {
+      "file": "models/bld.light_machine.1.glb"
+    },
+    "bld.long_table.1": {
+      "file": "models/bld.long_table.1.glb"
+    },
+    "bld.long_table.2": {
+      "file": "models/bld.long_table.2.glb"
+    },
+    "bld.lookout_bench.1": {
+      "file": "models/bld.lookout_bench.1.glb"
+    },
+    "bld.lookout_terrace.1": {
+      "file": "models/bld.lookout_terrace.1.glb"
+    },
+    "bld.lucky_pop.1": {
+      "file": "models/bld.lucky_pop.1.glb"
+    },
+    "bld.lucky_pop.2": {
+      "file": "models/bld.lucky_pop.2.glb"
+    },
+    "bld.market_arch.1": {
+      "file": "models/bld.market_arch.1.glb"
+    },
+    "bld.market_hall.1": {
+      "file": "models/bld.market_hall.1.glb"
+    },
+    "bld.market_lamps.1": {
+      "file": "models/bld.market_lamps.1.glb"
+    },
+    "bld.moon_table.1": {
+      "file": "models/bld.moon_table.1.glb"
+    },
+    "bld.night_garden.1": {
+      "file": "models/bld.night_garden.1.glb"
+    },
+    "bld.observatory.1": {
+      "file": "models/bld.observatory.1.glb"
+    },
+    "bld.old_bridge.1": {
+      "file": "models/bld.old_bridge.1.glb"
+    },
+    "bld.pet_park.1": {
+      "file": "models/bld.pet_park.1.glb"
+    },
+    "bld.pet_shop.1": {
+      "file": "models/bld.pet_shop.1.glb"
+    },
+    "bld.photo_booth.1": {
+      "file": "models/bld.photo_booth.1.glb"
+    },
+    "bld.player_two.1": {
+      "file": "models/bld.player_two.1.glb"
+    },
+    "bld.pond.1": {
+      "file": "models/bld.pond.1.glb"
+    },
+    "bld.post_office.1": {
+      "file": "models/bld.post_office.1.glb"
+    },
+    "bld.radio_tower.1": {
+      "file": "models/bld.radio_tower.1.glb"
+    },
+    "bld.record_shop.1": {
+      "file": "models/bld.record_shop.1.glb"
+    },
+    "bld.ruins_gate.1": {
+      "file": "models/bld.ruins_gate.1.glb"
+    },
+    "bld.shell_stage.1": {
+      "file": "models/bld.shell_stage.1.glb"
+    },
+    "bld.shelter.1": {
+      "file": "models/bld.shelter.1.glb"
+    },
+    "bld.site_2x2": {
+      "file": "models/bld.site_2x2.glb"
+    },
+    "bld.site_3x2": {
+      "file": "models/bld.site_3x2.glb"
+    },
+    "bld.site_3x3": {
+      "file": "models/bld.site_3x3.glb"
+    },
+    "bld.site_3x4": {
+      "file": "models/bld.site_3x4.glb"
+    },
+    "bld.site_4x2": {
+      "file": "models/bld.site_4x2.glb"
+    },
+    "bld.site_4x3": {
+      "file": "models/bld.site_4x3.glb"
+    },
+    "bld.site_4x4": {
+      "file": "models/bld.site_4x4.glb"
+    },
+    "bld.site_5x3": {
+      "file": "models/bld.site_5x3.glb"
+    },
+    "bld.site_5x3.5": {
+      "file": "models/bld.site_5x3.5.glb"
+    },
+    "bld.site_5x4": {
+      "file": "models/bld.site_5x4.glb"
+    },
+    "bld.site_5x5": {
+      "file": "models/bld.site_5x5.glb"
+    },
+    "bld.site_6x2": {
+      "file": "models/bld.site_6x2.glb"
+    },
+    "bld.site_6x3": {
+      "file": "models/bld.site_6x3.glb"
+    },
+    "bld.site_6x4": {
+      "file": "models/bld.site_6x4.glb"
+    },
+    "bld.site_6x5": {
+      "file": "models/bld.site_6x5.glb"
+    },
+    "bld.site_6x6": {
+      "file": "models/bld.site_6x6.glb"
+    },
+    "bld.site_8x3.5": {
+      "file": "models/bld.site_8x3.5.glb"
+    },
+    "bld.sophie_room.1": {
+      "file": "models/bld.sophie_room.1.glb"
+    },
+    "bld.sophie_treehouse.1": {
+      "file": "models/bld.sophie_treehouse.1.glb"
+    },
+    "bld.square_lantern.1": {
+      "file": "models/bld.square_lantern.1.glb"
+    },
+    "bld.square_lantern.2": {
+      "file": "models/bld.square_lantern.2.glb"
+    },
+    "bld.stage.1": {
+      "file": "models/bld.stage.1.glb"
+    },
+    "bld.star_path.1": {
+      "file": "models/bld.star_path.1.glb"
+    },
+    "bld.star_stairs.1": {
+      "file": "models/bld.star_stairs.1.glb"
+    },
+    "bld.storehouse.1": {
+      "file": "models/bld.storehouse.1.glb"
+    },
+    "bld.telescope.1": {
+      "file": "models/bld.telescope.1.glb"
+    },
+    "bld.veggie_garden.1": {
+      "file": "models/bld.veggie_garden.1.glb"
+    },
+    "bld.velvet_shop.1": {
+      "file": "models/bld.velvet_shop.1.glb"
+    },
+    "bld.violet_lamps.1": {
+      "file": "models/bld.violet_lamps.1.glb"
+    },
+    "bld.wedding_arch.1": {
+      "file": "models/bld.wedding_arch.1.glb"
+    },
+    "bld.winter_market.1": {
+      "file": "models/bld.winter_market.1.glb"
+    },
+    "bld.work_2x2": {
+      "file": "models/bld.work_2x2.glb"
+    },
+    "bld.work_3x2": {
+      "file": "models/bld.work_3x2.glb"
+    },
+    "bld.work_3x3": {
+      "file": "models/bld.work_3x3.glb"
+    },
+    "bld.work_3x4": {
+      "file": "models/bld.work_3x4.glb"
+    },
+    "bld.work_4x2": {
+      "file": "models/bld.work_4x2.glb"
+    },
+    "bld.work_4x3": {
+      "file": "models/bld.work_4x3.glb"
+    },
+    "bld.work_4x4": {
+      "file": "models/bld.work_4x4.glb"
+    },
+    "bld.work_5x3": {
+      "file": "models/bld.work_5x3.glb"
+    },
+    "bld.work_5x3.5": {
+      "file": "models/bld.work_5x3.5.glb"
+    },
+    "bld.work_5x4": {
+      "file": "models/bld.work_5x4.glb"
+    },
+    "bld.work_5x5": {
+      "file": "models/bld.work_5x5.glb"
+    },
+    "bld.work_6x2": {
+      "file": "models/bld.work_6x2.glb"
+    },
+    "bld.work_6x3": {
+      "file": "models/bld.work_6x3.glb"
+    },
+    "bld.work_6x4": {
+      "file": "models/bld.work_6x4.glb"
+    },
+    "bld.work_6x5": {
+      "file": "models/bld.work_6x5.glb"
+    },
+    "bld.work_6x6": {
+      "file": "models/bld.work_6x6.glb"
+    },
+    "bld.work_8x3.5": {
+      "file": "models/bld.work_8x3.5.glb"
+    },
+    "bld.workshop.1": {
+      "file": "models/bld.workshop.1.glb"
+    },
+    "char.alwaysabunny": {
+      "file": "models/char.alwaysabunny.glb",
+      "walkSpeed": 1.4,
+      "runSpeed": 4.12
+    },
+    "char.arctic": {
+      "file": "models/char.arctic.glb",
+      "walkSpeed": 1.33,
+      "runSpeed": 3.9
+    },
+    "char.cold": {
+      "file": "models/char.cold.glb",
+      "walkSpeed": 1.32,
+      "runSpeed": 3.97
+    },
+    "char.crisman": {
+      "file": "models/char.crisman.glb",
+      "walkSpeed": 1.31,
+      "runSpeed": 3.74
+    },
+    "char.duck.1": {
+      "file": "models/char.duck.1.glb",
+      "walkSpeed": 0.55
+    },
+    "char.duck.2": {
+      "file": "models/char.duck.2.glb",
+      "walkSpeed": 0.55
+    },
+    "char.duck.3": {
+      "file": "models/char.duck.3.glb",
+      "walkSpeed": 0.55
+    },
+    "char.duck.4": {
+      "file": "models/char.duck.4.glb",
+      "walkSpeed": 0.55
+    },
+    "char.ekko": {
+      "file": "models/char.ekko.glb",
+      "walkSpeed": 1.125,
+      "runSpeed": 2.805
+    },
+    "char.elyse": {
+      "file": "models/char.elyse.glb",
+      "walkSpeed": 1.125,
+      "runSpeed": 2.805
+    },
+    "char.filo": {
+      "file": "models/char.filo.glb",
+      "walkSpeed": 1.05,
+      "runSpeed": 2.55
+    },
+    "char.graci": {
+      "file": "models/char.graci.glb",
+      "walkSpeed": 1.45,
+      "runSpeed": 4.28
+    },
+    "char.hen.1": {
+      "file": "models/char.hen.1.glb",
+      "walkSpeed": 0.55
+    },
+    "char.hen.2": {
+      "file": "models/char.hen.2.glb",
+      "walkSpeed": 0.55
+    },
+    "char.hen.3": {
+      "file": "models/char.hen.3.glb",
+      "walkSpeed": 0.55
+    },
+    "char.hen.4": {
+      "file": "models/char.hen.4.glb",
+      "walkSpeed": 0.55
+    },
+    "char.hen.5": {
+      "file": "models/char.hen.5.glb",
+      "walkSpeed": 0.55
+    },
+    "char.hen.6": {
+      "file": "models/char.hen.6.glb",
+      "walkSpeed": 0.55
+    },
+    "char.jason": {
+      "file": "models/char.jason.glb",
+      "walkSpeed": 1.44,
+      "runSpeed": 4.18
+    },
+    "char.jean": {
+      "file": "models/char.jean.glb",
+      "walkSpeed": 1.37,
+      "runSpeed": 3.15
+    },
+    "char.karo": {
+      "file": "models/char.karo.glb",
+      "walkSpeed": 1.32,
+      "runSpeed": 4.23
+    },
+    "char.karo_gala": {
+      "file": "models/char.karo_gala.glb",
+      "walkSpeed": 1.52,
+      "runSpeed": 2.44
+    },
+    "char.laly": {
+      "file": "models/char.laly.glb",
+      "walkSpeed": 1.5,
+      "runSpeed": 4.39
+    },
+    "char.leox": {
+      "file": "models/char.leox.glb",
+      "walkSpeed": 1.23,
+      "runSpeed": 3.63
+    },
+    "char.lexx": {
+      "file": "models/char.lexx.glb",
+      "walkSpeed": 1.4,
+      "runSpeed": 4.1
+    },
+    "char.onemaru": {
+      "file": "models/char.onemaru.glb",
+      "walkSpeed": 1.24,
+      "runSpeed": 3.98
+    },
+    "char.rabbit.1": {
+      "file": "models/char.rabbit.1.glb",
+      "walkSpeed": 0.8
+    },
+    "char.rabbit.2": {
+      "file": "models/char.rabbit.2.glb",
+      "walkSpeed": 0.8
+    },
+    "char.rabbit.3": {
+      "file": "models/char.rabbit.3.glb",
+      "walkSpeed": 0.8
+    },
+    "char.rabbit.4": {
+      "file": "models/char.rabbit.4.glb",
+      "walkSpeed": 0.8
+    },
+    "char.ramastol": {
+      "file": "models/char.ramastol.glb",
+      "walkSpeed": 1.47,
+      "runSpeed": 4.14
+    },
+    "char.rick": {
+      "file": "models/char.rick.glb",
+      "walkSpeed": 1.33,
+      "runSpeed": 3.76
+    },
+    "char.rooster": {
+      "file": "models/char.rooster.glb",
+      "walkSpeed": 0.55
+    },
+    "char.sophie": {
+      "file": "models/char.sophie.glb",
+      "walkSpeed": 1.04,
+      "runSpeed": 3.14
+    },
+    "char.sophie_gala": {
+      "file": "models/char.sophie_gala.glb",
+      "walkSpeed": 1.16,
+      "runSpeed": 3.43
+    },
+    "char.tony": {
+      "file": "models/char.tony.glb",
+      "walkSpeed": 1.46,
+      "runSpeed": 4.22
+    },
+    "char.tony_gala": {
+      "file": "models/char.tony_gala.glb",
+      "walkSpeed": 1.43,
+      "runSpeed": 3.25
+    },
+    "char.zaphiruz": {
+      "file": "models/char.zaphiruz.glb",
+      "walkSpeed": 1.51,
+      "runSpeed": 4.5
+    },
+    "char.zven": {
+      "file": "models/char.zven.glb",
+      "walkSpeed": 1.43,
+      "runSpeed": 4.19
+    },
+    "decor.anime_shelf": {
+      "file": "models/decor.anime_shelf.glb"
+    },
+    "decor.art_6": {
+      "file": "models/decor.art_6.glb"
+    },
+    "decor.art_7": {
+      "file": "models/decor.art_7.glb"
+    },
+    "decor.art_8": {
+      "file": "models/decor.art_8.glb"
+    },
+    "decor.artroom_deco_1": {
+      "file": "models/decor.artroom_deco_1.glb"
+    },
+    "decor.artroom_deco_2": {
+      "file": "models/decor.artroom_deco_2.glb"
+    },
+    "decor.artroom_deco_3": {
+      "file": "models/decor.artroom_deco_3.glb"
+    },
+    "decor.artroom_deco_4": {
+      "file": "models/decor.artroom_deco_4.glb"
+    },
+    "decor.artroom_deco_5": {
+      "file": "models/decor.artroom_deco_5.glb"
+    },
+    "decor.artroom_deco_6": {
+      "file": "models/decor.artroom_deco_6.glb"
+    },
+    "decor.artroom_deco_7": {
+      "file": "models/decor.artroom_deco_7.glb"
+    },
+    "decor.artroom_deco_8": {
+      "file": "models/decor.artroom_deco_8.glb"
+    },
+    "decor.asia_6": {
+      "file": "models/decor.asia_6.glb"
+    },
+    "decor.asia_7": {
+      "file": "models/decor.asia_7.glb"
+    },
+    "decor.asia_8": {
+      "file": "models/decor.asia_8.glb"
+    },
+    "decor.autumn_deco_1": {
+      "file": "models/decor.autumn_deco_1.glb"
+    },
+    "decor.autumn_deco_2": {
+      "file": "models/decor.autumn_deco_2.glb"
+    },
+    "decor.autumn_deco_3": {
+      "file": "models/decor.autumn_deco_3.glb"
+    },
+    "decor.autumn_deco_4": {
+      "file": "models/decor.autumn_deco_4.glb"
+    },
+    "decor.autumn_deco_5": {
+      "file": "models/decor.autumn_deco_5.glb"
+    },
+    "decor.autumn_deco_6": {
+      "file": "models/decor.autumn_deco_6.glb"
+    },
+    "decor.autumn_deco_7": {
+      "file": "models/decor.autumn_deco_7.glb"
+    },
+    "decor.autumn_deco_8": {
+      "file": "models/decor.autumn_deco_8.glb"
+    },
+    "decor.bakery_6": {
+      "file": "models/decor.bakery_6.glb"
+    },
+    "decor.bakery_7": {
+      "file": "models/decor.bakery_7.glb"
+    },
+    "decor.bakery_8": {
+      "file": "models/decor.bakery_8.glb"
+    },
+    "decor.blacklace_deco_1": {
+      "file": "models/decor.blacklace_deco_1.glb"
+    },
+    "decor.blacklace_deco_2": {
+      "file": "models/decor.blacklace_deco_2.glb"
+    },
+    "decor.blacklace_deco_3": {
+      "file": "models/decor.blacklace_deco_3.glb"
+    },
+    "decor.blacklace_deco_4": {
+      "file": "models/decor.blacklace_deco_4.glb"
+    },
+    "decor.blacklace_deco_5": {
+      "file": "models/decor.blacklace_deco_5.glb"
+    },
+    "decor.blacklace_deco_6": {
+      "file": "models/decor.blacklace_deco_6.glb"
+    },
+    "decor.blacklace_deco_7": {
+      "file": "models/decor.blacklace_deco_7.glb"
+    },
+    "decor.blacklace_deco_8": {
+      "file": "models/decor.blacklace_deco_8.glb"
+    },
+    "decor.bridal_7": {
+      "file": "models/decor.bridal_7.glb"
+    },
+    "decor.bridal_8": {
+      "file": "models/decor.bridal_8.glb"
+    },
+    "decor.cafe_deco_1": {
+      "file": "models/decor.cafe_deco_1.glb"
+    },
+    "decor.cafe_deco_2": {
+      "file": "models/decor.cafe_deco_2.glb"
+    },
+    "decor.cafe_deco_3": {
+      "file": "models/decor.cafe_deco_3.glb"
+    },
+    "decor.cafe_deco_4": {
+      "file": "models/decor.cafe_deco_4.glb"
+    },
+    "decor.cafe_deco_5": {
+      "file": "models/decor.cafe_deco_5.glb"
+    },
+    "decor.cafe_deco_6": {
+      "file": "models/decor.cafe_deco_6.glb"
+    },
+    "decor.cafe_deco_7": {
+      "file": "models/decor.cafe_deco_7.glb"
+    },
+    "decor.cafe_deco_8": {
+      "file": "models/decor.cafe_deco_8.glb"
+    },
+    "decor.candle_6": {
+      "file": "models/decor.candle_6.glb"
+    },
+    "decor.candle_7": {
+      "file": "models/decor.candle_7.glb"
+    },
+    "decor.candle_8": {
+      "file": "models/decor.candle_8.glb"
+    },
+    "decor.catgear_deco_1": {
+      "file": "models/decor.catgear_deco_1.glb"
+    },
+    "decor.catgear_deco_2": {
+      "file": "models/decor.catgear_deco_2.glb"
+    },
+    "decor.catgear_deco_3": {
+      "file": "models/decor.catgear_deco_3.glb"
+    },
+    "decor.catgear_deco_4": {
+      "file": "models/decor.catgear_deco_4.glb"
+    },
+    "decor.catgear_deco_5": {
+      "file": "models/decor.catgear_deco_5.glb"
+    },
+    "decor.catgear_deco_6": {
+      "file": "models/decor.catgear_deco_6.glb"
+    },
+    "decor.catgear_deco_7": {
+      "file": "models/decor.catgear_deco_7.glb"
+    },
+    "decor.catgear_deco_8": {
+      "file": "models/decor.catgear_deco_8.glb"
+    },
+    "decor.cats_deco_1": {
+      "file": "models/decor.cats_deco_1.glb"
+    },
+    "decor.cats_deco_2": {
+      "file": "models/decor.cats_deco_2.glb"
+    },
+    "decor.cats_deco_3": {
+      "file": "models/decor.cats_deco_3.glb"
+    },
+    "decor.cats_deco_4": {
+      "file": "models/decor.cats_deco_4.glb"
+    },
+    "decor.cats_deco_5": {
+      "file": "models/decor.cats_deco_5.glb"
+    },
+    "decor.cats_deco_6": {
+      "file": "models/decor.cats_deco_6.glb"
+    },
+    "decor.cats_deco_7": {
+      "file": "models/decor.cats_deco_7.glb"
+    },
+    "decor.cats_deco_8": {
+      "file": "models/decor.cats_deco_8.glb"
+    },
+    "decor.coop_deco_1": {
+      "file": "models/decor.coop_deco_1.glb"
+    },
+    "decor.coop_deco_2": {
+      "file": "models/decor.coop_deco_2.glb"
+    },
+    "decor.coop_deco_3": {
+      "file": "models/decor.coop_deco_3.glb"
+    },
+    "decor.coop_deco_4": {
+      "file": "models/decor.coop_deco_4.glb"
+    },
+    "decor.coop_deco_5": {
+      "file": "models/decor.coop_deco_5.glb"
+    },
+    "decor.coop_deco_6": {
+      "file": "models/decor.coop_deco_6.glb"
+    },
+    "decor.coop_deco_7": {
+      "file": "models/decor.coop_deco_7.glb"
+    },
+    "decor.coop_deco_8": {
+      "file": "models/decor.coop_deco_8.glb"
+    },
+    "decor.cuddle_sofa": {
+      "file": "models/decor.cuddle_sofa.glb"
+    },
+    "decor.dogpark_deco_1": {
+      "file": "models/decor.dogpark_deco_1.glb"
+    },
+    "decor.dogpark_deco_2": {
+      "file": "models/decor.dogpark_deco_2.glb"
+    },
+    "decor.dogpark_deco_3": {
+      "file": "models/decor.dogpark_deco_3.glb"
+    },
+    "decor.dogpark_deco_4": {
+      "file": "models/decor.dogpark_deco_4.glb"
+    },
+    "decor.dogpark_deco_5": {
+      "file": "models/decor.dogpark_deco_5.glb"
+    },
+    "decor.dogpark_deco_6": {
+      "file": "models/decor.dogpark_deco_6.glb"
+    },
+    "decor.dogpark_deco_7": {
+      "file": "models/decor.dogpark_deco_7.glb"
+    },
+    "decor.dogpark_deco_8": {
+      "file": "models/decor.dogpark_deco_8.glb"
+    },
+    "decor.fabric_6": {
+      "file": "models/decor.fabric_6.glb"
+    },
+    "decor.fabric_7": {
+      "file": "models/decor.fabric_7.glb"
+    },
+    "decor.fabric_8": {
+      "file": "models/decor.fabric_8.glb"
+    },
+    "decor.floor_cushions": {
+      "file": "models/decor.floor_cushions.glb"
+    },
+    "decor.flower_6": {
+      "file": "models/decor.flower_6.glb"
+    },
+    "decor.flower_7": {
+      "file": "models/decor.flower_7.glb"
+    },
+    "decor.flower_8": {
+      "file": "models/decor.flower_8.glb"
+    },
+    "decor.game_console": {
+      "file": "models/decor.game_console.glb"
+    },
+    "decor.gamer_deco_1": {
+      "file": "models/decor.gamer_deco_1.glb"
+    },
+    "decor.gamer_deco_2": {
+      "file": "models/decor.gamer_deco_2.glb"
+    },
+    "decor.gamer_deco_3": {
+      "file": "models/decor.gamer_deco_3.glb"
+    },
+    "decor.gamer_deco_4": {
+      "file": "models/decor.gamer_deco_4.glb"
+    },
+    "decor.gamer_deco_5": {
+      "file": "models/decor.gamer_deco_5.glb"
+    },
+    "decor.gamer_deco_6": {
+      "file": "models/decor.gamer_deco_6.glb"
+    },
+    "decor.gamer_deco_7": {
+      "file": "models/decor.gamer_deco_7.glb"
+    },
+    "decor.gamer_deco_8": {
+      "file": "models/decor.gamer_deco_8.glb"
+    },
+    "decor.gaming_tv": {
+      "file": "models/decor.gaming_tv.glb"
+    },
+    "decor.garden_deco_1": {
+      "file": "models/decor.garden_deco_1.glb"
+    },
+    "decor.garden_deco_2": {
+      "file": "models/decor.garden_deco_2.glb"
+    },
+    "decor.garden_deco_3": {
+      "file": "models/decor.garden_deco_3.glb"
+    },
+    "decor.garden_deco_4": {
+      "file": "models/decor.garden_deco_4.glb"
+    },
+    "decor.garden_deco_5": {
+      "file": "models/decor.garden_deco_5.glb"
+    },
+    "decor.garden_deco_6": {
+      "file": "models/decor.garden_deco_6.glb"
+    },
+    "decor.garden_deco_7": {
+      "file": "models/decor.garden_deco_7.glb"
+    },
+    "decor.garden_deco_8": {
+      "file": "models/decor.garden_deco_8.glb"
+    },
+    "decor.gothgarden_deco_1": {
+      "file": "models/decor.gothgarden_deco_1.glb"
+    },
+    "decor.gothgarden_deco_2": {
+      "file": "models/decor.gothgarden_deco_2.glb"
+    },
+    "decor.gothgarden_deco_3": {
+      "file": "models/decor.gothgarden_deco_3.glb"
+    },
+    "decor.gothgarden_deco_4": {
+      "file": "models/decor.gothgarden_deco_4.glb"
+    },
+    "decor.gothgarden_deco_5": {
+      "file": "models/decor.gothgarden_deco_5.glb"
+    },
+    "decor.gothgarden_deco_6": {
+      "file": "models/decor.gothgarden_deco_6.glb"
+    },
+    "decor.gothgarden_deco_7": {
+      "file": "models/decor.gothgarden_deco_7.glb"
+    },
+    "decor.gothgarden_deco_8": {
+      "file": "models/decor.gothgarden_deco_8.glb"
+    },
+    "decor.gothhome_deco_1": {
+      "file": "models/decor.gothhome_deco_1.glb"
+    },
+    "decor.gothhome_deco_2": {
+      "file": "models/decor.gothhome_deco_2.glb"
+    },
+    "decor.gothhome_deco_3": {
+      "file": "models/decor.gothhome_deco_3.glb"
+    },
+    "decor.gothhome_deco_4": {
+      "file": "models/decor.gothhome_deco_4.glb"
+    },
+    "decor.gothhome_deco_5": {
+      "file": "models/decor.gothhome_deco_5.glb"
+    },
+    "decor.gothhome_deco_6": {
+      "file": "models/decor.gothhome_deco_6.glb"
+    },
+    "decor.gothhome_deco_7": {
+      "file": "models/decor.gothhome_deco_7.glb"
+    },
+    "decor.gothhome_deco_8": {
+      "file": "models/decor.gothhome_deco_8.glb"
+    },
+    "decor.gothparlor_deco_1": {
+      "file": "models/decor.gothparlor_deco_1.glb"
+    },
+    "decor.gothparlor_deco_2": {
+      "file": "models/decor.gothparlor_deco_2.glb"
+    },
+    "decor.gothparlor_deco_3": {
+      "file": "models/decor.gothparlor_deco_3.glb"
+    },
+    "decor.gothparlor_deco_4": {
+      "file": "models/decor.gothparlor_deco_4.glb"
+    },
+    "decor.gothparlor_deco_5": {
+      "file": "models/decor.gothparlor_deco_5.glb"
+    },
+    "decor.gothparlor_deco_6": {
+      "file": "models/decor.gothparlor_deco_6.glb"
+    },
+    "decor.gothparlor_deco_7": {
+      "file": "models/decor.gothparlor_deco_7.glb"
+    },
+    "decor.gothparlor_deco_8": {
+      "file": "models/decor.gothparlor_deco_8.glb"
+    },
+    "decor.herb_6": {
+      "file": "models/decor.herb_6.glb"
+    },
+    "decor.herb_7": {
+      "file": "models/decor.herb_7.glb"
+    },
+    "decor.herb_8": {
+      "file": "models/decor.herb_8.glb"
+    },
+    "decor.lamp_6": {
+      "file": "models/decor.lamp_6.glb"
+    },
+    "decor.lamp_7": {
+      "file": "models/decor.lamp_7.glb"
+    },
+    "decor.lamp_8": {
+      "file": "models/decor.lamp_8.glb"
+    },
+    "decor.littleband_deco_1": {
+      "file": "models/decor.littleband_deco_1.glb"
+    },
+    "decor.littleband_deco_2": {
+      "file": "models/decor.littleband_deco_2.glb"
+    },
+    "decor.littleband_deco_3": {
+      "file": "models/decor.littleband_deco_3.glb"
+    },
+    "decor.littleband_deco_4": {
+      "file": "models/decor.littleband_deco_4.glb"
+    },
+    "decor.littleband_deco_5": {
+      "file": "models/decor.littleband_deco_5.glb"
+    },
+    "decor.littleband_deco_6": {
+      "file": "models/decor.littleband_deco_6.glb"
+    },
+    "decor.littleband_deco_7": {
+      "file": "models/decor.littleband_deco_7.glb"
+    },
+    "decor.littleband_deco_8": {
+      "file": "models/decor.littleband_deco_8.glb"
+    },
+    "decor.moontable_deco_1": {
+      "file": "models/decor.moontable_deco_1.glb"
+    },
+    "decor.moontable_deco_2": {
+      "file": "models/decor.moontable_deco_2.glb"
+    },
+    "decor.moontable_deco_3": {
+      "file": "models/decor.moontable_deco_3.glb"
+    },
+    "decor.moontable_deco_4": {
+      "file": "models/decor.moontable_deco_4.glb"
+    },
+    "decor.moontable_deco_5": {
+      "file": "models/decor.moontable_deco_5.glb"
+    },
+    "decor.moontable_deco_6": {
+      "file": "models/decor.moontable_deco_6.glb"
+    },
+    "decor.moontable_deco_7": {
+      "file": "models/decor.moontable_deco_7.glb"
+    },
+    "decor.moontable_deco_8": {
+      "file": "models/decor.moontable_deco_8.glb"
+    },
+    "decor.music_deco_1": {
+      "file": "models/decor.music_deco_1.glb"
+    },
+    "decor.music_deco_2": {
+      "file": "models/decor.music_deco_2.glb"
+    },
+    "decor.music_deco_3": {
+      "file": "models/decor.music_deco_3.glb"
+    },
+    "decor.music_deco_4": {
+      "file": "models/decor.music_deco_4.glb"
+    },
+    "decor.music_deco_5": {
+      "file": "models/decor.music_deco_5.glb"
+    },
+    "decor.music_deco_6": {
+      "file": "models/decor.music_deco_6.glb"
+    },
+    "decor.music_deco_7": {
+      "file": "models/decor.music_deco_7.glb"
+    },
+    "decor.music_deco_8": {
+      "file": "models/decor.music_deco_8.glb"
+    },
+    "decor.pet_6": {
+      "file": "models/decor.pet_6.glb"
+    },
+    "decor.pet_7": {
+      "file": "models/decor.pet_7.glb"
+    },
+    "decor.pet_8": {
+      "file": "models/decor.pet_8.glb"
+    },
+    "decor.pixel_6": {
+      "file": "models/decor.pixel_6.glb"
+    },
+    "decor.pixel_7": {
+      "file": "models/decor.pixel_7.glb"
+    },
+    "decor.pixel_8": {
+      "file": "models/decor.pixel_8.glb"
+    },
+    "decor.road_deco_1": {
+      "file": "models/decor.road_deco_1.glb"
+    },
+    "decor.road_deco_2": {
+      "file": "models/decor.road_deco_2.glb"
+    },
+    "decor.road_deco_3": {
+      "file": "models/decor.road_deco_3.glb"
+    },
+    "decor.road_deco_4": {
+      "file": "models/decor.road_deco_4.glb"
+    },
+    "decor.road_deco_5": {
+      "file": "models/decor.road_deco_5.glb"
+    },
+    "decor.road_deco_6": {
+      "file": "models/decor.road_deco_6.glb"
+    },
+    "decor.road_deco_7": {
+      "file": "models/decor.road_deco_7.glb"
+    },
+    "decor.road_deco_8": {
+      "file": "models/decor.road_deco_8.glb"
+    },
+    "decor.snack_table": {
+      "file": "models/decor.snack_table.glb"
+    },
+    "decor.sophie_deco_1": {
+      "file": "models/decor.sophie_deco_1.glb"
+    },
+    "decor.sophie_deco_2": {
+      "file": "models/decor.sophie_deco_2.glb"
+    },
+    "decor.sophie_deco_3": {
+      "file": "models/decor.sophie_deco_3.glb"
+    },
+    "decor.sophie_deco_4": {
+      "file": "models/decor.sophie_deco_4.glb"
+    },
+    "decor.sophie_deco_5": {
+      "file": "models/decor.sophie_deco_5.glb"
+    },
+    "decor.sophie_deco_6": {
+      "file": "models/decor.sophie_deco_6.glb"
+    },
+    "decor.sophie_deco_7": {
+      "file": "models/decor.sophie_deco_7.glb"
+    },
+    "decor.sophie_deco_8": {
+      "file": "models/decor.sophie_deco_8.glb"
+    },
+    "decor.spring_deco_1": {
+      "file": "models/decor.spring_deco_1.glb"
+    },
+    "decor.spring_deco_2": {
+      "file": "models/decor.spring_deco_2.glb"
+    },
+    "decor.spring_deco_3": {
+      "file": "models/decor.spring_deco_3.glb"
+    },
+    "decor.spring_deco_4": {
+      "file": "models/decor.spring_deco_4.glb"
+    },
+    "decor.spring_deco_5": {
+      "file": "models/decor.spring_deco_5.glb"
+    },
+    "decor.spring_deco_6": {
+      "file": "models/decor.spring_deco_6.glb"
+    },
+    "decor.spring_deco_7": {
+      "file": "models/decor.spring_deco_7.glb"
+    },
+    "decor.spring_deco_8": {
+      "file": "models/decor.spring_deco_8.glb"
+    },
+    "decor.stars_deco_1": {
+      "file": "models/decor.stars_deco_1.glb"
+    },
+    "decor.stars_deco_2": {
+      "file": "models/decor.stars_deco_2.glb"
+    },
+    "decor.stars_deco_3": {
+      "file": "models/decor.stars_deco_3.glb"
+    },
+    "decor.stars_deco_4": {
+      "file": "models/decor.stars_deco_4.glb"
+    },
+    "decor.stars_deco_5": {
+      "file": "models/decor.stars_deco_5.glb"
+    },
+    "decor.stars_deco_6": {
+      "file": "models/decor.stars_deco_6.glb"
+    },
+    "decor.stars_deco_7": {
+      "file": "models/decor.stars_deco_7.glb"
+    },
+    "decor.stars_deco_8": {
+      "file": "models/decor.stars_deco_8.glb"
+    },
+    "decor.stone_6": {
+      "file": "models/decor.stone_6.glb"
+    },
+    "decor.stone_7": {
+      "file": "models/decor.stone_7.glb"
+    },
+    "decor.stone_8": {
+      "file": "models/decor.stone_8.glb"
+    },
+    "decor.toy_6": {
+      "file": "models/decor.toy_6.glb"
+    },
+    "decor.toy_7": {
+      "file": "models/decor.toy_7.glb"
+    },
+    "decor.toy_8": {
+      "file": "models/decor.toy_8.glb"
+    },
+    "decor.velvet_6": {
+      "file": "models/decor.velvet_6.glb"
+    },
+    "decor.velvet_7": {
+      "file": "models/decor.velvet_7.glb"
+    },
+    "decor.velvet_8": {
+      "file": "models/decor.velvet_8.glb"
+    },
+    "decor.violet_deco_1": {
+      "file": "models/decor.violet_deco_1.glb"
+    },
+    "decor.violet_deco_2": {
+      "file": "models/decor.violet_deco_2.glb"
+    },
+    "decor.violet_deco_3": {
+      "file": "models/decor.violet_deco_3.glb"
+    },
+    "decor.violet_deco_4": {
+      "file": "models/decor.violet_deco_4.glb"
+    },
+    "decor.violet_deco_5": {
+      "file": "models/decor.violet_deco_5.glb"
+    },
+    "decor.violet_deco_6": {
+      "file": "models/decor.violet_deco_6.glb"
+    },
+    "decor.violet_deco_7": {
+      "file": "models/decor.violet_deco_7.glb"
+    },
+    "decor.violet_deco_8": {
+      "file": "models/decor.violet_deco_8.glb"
+    },
+    "decor.wedding_deco_1": {
+      "file": "models/decor.wedding_deco_1.glb"
+    },
+    "decor.wedding_deco_2": {
+      "file": "models/decor.wedding_deco_2.glb"
+    },
+    "decor.wedding_deco_3": {
+      "file": "models/decor.wedding_deco_3.glb"
+    },
+    "decor.wedding_deco_4": {
+      "file": "models/decor.wedding_deco_4.glb"
+    },
+    "decor.wedding_deco_5": {
+      "file": "models/decor.wedding_deco_5.glb"
+    },
+    "decor.wedding_deco_6": {
+      "file": "models/decor.wedding_deco_6.glb"
+    },
+    "decor.wedding_deco_7": {
+      "file": "models/decor.wedding_deco_7.glb"
+    },
+    "decor.wedding_deco_8": {
+      "file": "models/decor.wedding_deco_8.glb"
+    },
+    "decor.winter_deco_1": {
+      "file": "models/decor.winter_deco_1.glb"
+    },
+    "decor.winter_deco_2": {
+      "file": "models/decor.winter_deco_2.glb"
+    },
+    "decor.winter_deco_3": {
+      "file": "models/decor.winter_deco_3.glb"
+    },
+    "decor.winter_deco_4": {
+      "file": "models/decor.winter_deco_4.glb"
+    },
+    "decor.winter_deco_5": {
+      "file": "models/decor.winter_deco_5.glb"
+    },
+    "decor.winter_deco_6": {
+      "file": "models/decor.winter_deco_6.glb"
+    },
+    "decor.winter_deco_7": {
+      "file": "models/decor.winter_deco_7.glb"
+    },
+    "decor.winter_deco_8": {
+      "file": "models/decor.winter_deco_8.glb"
+    },
+    "decor.wood_6": {
+      "file": "models/decor.wood_6.glb"
+    },
+    "decor.wood_7": {
+      "file": "models/decor.wood_7.glb"
+    },
+    "decor.wood_8": {
+      "file": "models/decor.wood_8.glb"
+    },
+    "piece.unscrew.box": {
+      "file": "models/piece.unscrew.box.glb"
+    },
+    "piece.unscrew.plate_corner": {
+      "file": "models/piece.unscrew.plate_corner.glb"
+    },
+    "piece.unscrew.plate_long": {
+      "file": "models/piece.unscrew.plate_long.glb"
+    },
+    "piece.unscrew.plate_round": {
+      "file": "models/piece.unscrew.plate_round.glb"
+    },
+    "piece.unscrew.screw": {
+      "file": "models/piece.unscrew.screw.glb"
+    },
+    "piece.unscrew.screwdriver": {
+      "file": "models/piece.unscrew.screwdriver.glb"
+    },
+    "prop.barrel": {
+      "file": "models/prop.barrel.glb"
+    },
+    "prop.bed_2m_a": {
+      "file": "models/prop.bed_2m_a.glb"
+    },
+    "prop.bed_2m_b": {
+      "file": "models/prop.bed_2m_b.glb"
+    },
+    "prop.bed_round": {
+      "file": "models/prop.bed_round.glb"
+    },
+    "prop.bench": {
+      "file": "models/prop.bench.glb"
+    },
+    "prop.birdbath": {
+      "file": "models/prop.birdbath.glb"
+    },
+    "prop.bush": {
+      "file": "models/prop.bush.glb"
+    },
+    "prop.bush_flowers": {
+      "file": "models/prop.bush_flowers.glb"
+    },
+    "prop.corner_garden_a": {
+      "file": "models/prop.corner_garden_a.glb"
+    },
+    "prop.corner_garden_b": {
+      "file": "models/prop.corner_garden_b.glb"
+    },
+    "prop.crate": {
+      "file": "models/prop.crate.glb"
+    },
+    "prop.dock": {
+      "file": "models/prop.dock.glb"
+    },
+    "prop.fence": {
+      "file": "models/prop.fence.glb"
+    },
+    "prop.fence_gate": {
+      "file": "models/prop.fence_gate.glb"
+    },
+    "prop.fence_post": {
+      "file": "models/prop.fence_post.glb"
+    },
+    "prop.flower_box": {
+      "file": "models/prop.flower_box.glb"
+    },
+    "prop.flowers_mix": {
+      "file": "models/prop.flowers_mix.glb"
+    },
+    "prop.flowers_pink": {
+      "file": "models/prop.flowers_pink.glb"
+    },
+    "prop.garden_lights_2m": {
+      "file": "models/prop.garden_lights_2m.glb"
+    },
+    "prop.garden_nook": {
+      "file": "models/prop.garden_nook.glb"
+    },
+    "prop.garden_path_1m": {
+      "file": "models/prop.garden_path_1m.glb"
+    },
+    "prop.garden_path_end": {
+      "file": "models/prop.garden_path_end.glb"
+    },
+    "prop.goth_ghost": {
+      "file": "models/prop.goth_ghost.glb"
+    },
+    "prop.goth_odette": {
+      "file": "models/prop.goth_odette.glb"
+    },
+    "prop.grass_tuft": {
+      "file": "models/prop.grass_tuft.glb"
+    },
+    "prop.hedge_2m": {
+      "file": "models/prop.hedge_2m.glb"
+    },
+    "prop.hedge_corner": {
+      "file": "models/prop.hedge_corner.glb"
+    },
+    "prop.hedge_end": {
+      "file": "models/prop.hedge_end.glb"
+    },
+    "prop.lantern_post": {
+      "file": "models/prop.lantern_post.glb"
+    },
+    "prop.mailbox": {
+      "file": "models/prop.mailbox.glb"
+    },
+    "prop.market_stall": {
+      "file": "models/prop.market_stall.glb"
+    },
+    "prop.mist_1": {
+      "file": "models/prop.mist_1.glb"
+    },
+    "prop.mist_2": {
+      "file": "models/prop.mist_2.glb"
+    },
+    "prop.mist_3": {
+      "file": "models/prop.mist_3.glb"
+    },
+    "prop.path_edge": {
+      "file": "models/prop.path_edge.glb"
+    },
+    "prop.path_steps": {
+      "file": "models/prop.path_steps.glb"
+    },
+    "prop.path_tile": {
+      "file": "models/prop.path_tile.glb"
+    },
+    "prop.picket_2m": {
+      "file": "models/prop.picket_2m.glb"
+    },
+    "prop.picket_corner": {
+      "file": "models/prop.picket_corner.glb"
+    },
+    "prop.puff_1": {
+      "file": "models/prop.puff_1.glb"
+    },
+    "prop.puff_2": {
+      "file": "models/prop.puff_2.glb"
+    },
+    "prop.puff_3": {
+      "file": "models/prop.puff_3.glb"
+    },
+    "prop.rock": {
+      "file": "models/prop.rock.glb"
+    },
+    "prop.rock_big": {
+      "file": "models/prop.rock_big.glb"
+    },
+    "prop.sign_bat": {
+      "file": "models/prop.sign_bat.glb"
+    },
+    "prop.sign_candle": {
+      "file": "models/prop.sign_candle.glb"
+    },
+    "prop.sign_card": {
+      "file": "models/prop.sign_card.glb"
+    },
+    "prop.sign_cover": {
+      "file": "models/prop.sign_cover.glb"
+    },
+    "prop.sign_hat": {
+      "file": "models/prop.sign_hat.glb"
+    },
+    "prop.sign_needle": {
+      "file": "models/prop.sign_needle.glb"
+    },
+    "prop.sign_petals": {
+      "file": "models/prop.sign_petals.glb"
+    },
+    "prop.sign_thread": {
+      "file": "models/prop.sign_thread.glb"
+    },
+    "prop.signpost": {
+      "file": "models/prop.signpost.glb"
+    },
+    "prop.string_lights": {
+      "file": "models/prop.string_lights.glb"
+    },
+    "prop.studio_kite": {
+      "file": "models/prop.studio_kite.glb"
+    },
+    "prop.studio_mug": {
+      "file": "models/prop.studio_mug.glb"
+    },
+    "prop.tree": {
+      "file": "models/prop.tree.glb"
+    },
+    "prop.tree_pine": {
+      "file": "models/prop.tree_pine.glb"
+    },
+    "prop.tree_pink": {
+      "file": "models/prop.tree_pink.glb"
+    },
+    "prop.tuna_can": {
+      "file": "models/prop.tuna_can.glb"
+    },
+    "prop.wear_bandana": {
+      "file": "models/prop.wear_bandana.glb"
+    },
+    "prop.wear_bow": {
+      "file": "models/prop.wear_bow.glb"
+    },
+    "prop.wear_bowtie": {
+      "file": "models/prop.wear_bowtie.glb"
+    },
+    "prop.wear_cape": {
+      "file": "models/prop.wear_cape.glb"
+    },
+    "prop.wear_collar": {
+      "file": "models/prop.wear_collar.glb"
+    },
+    "prop.wear_crown": {
+      "file": "models/prop.wear_crown.glb"
+    },
+    "prop.wear_goth_art_beret": {
+      "file": "models/prop.wear_goth_art_beret.glb"
+    },
+    "prop.wear_goth_bats": {
+      "file": "models/prop.wear_goth_bats.glb"
+    },
+    "prop.wear_goth_batwings": {
+      "file": "models/prop.wear_goth_batwings.glb"
+    },
+    "prop.wear_goth_choker": {
+      "file": "models/prop.wear_goth_choker.glb"
+    },
+    "prop.wear_goth_cloak": {
+      "file": "models/prop.wear_goth_cloak.glb"
+    },
+    "prop.wear_goth_mooncrown": {
+      "file": "models/prop.wear_goth_mooncrown.glb"
+    },
+    "prop.wear_goth_mt_catcap": {
+      "file": "models/prop.wear_goth_mt_catcap.glb"
+    },
+    "prop.wear_goth_mt_headband": {
+      "file": "models/prop.wear_goth_mt_headband.glb"
+    },
+    "prop.wear_goth_p2_glasses": {
+      "file": "models/prop.wear_goth_p2_glasses.glb"
+    },
+    "prop.wear_goth_p2_headset": {
+      "file": "models/prop.wear_goth_p2_headset.glb"
+    },
+    "prop.wear_goth_ruff": {
+      "file": "models/prop.wear_goth_ruff.glb"
+    },
+    "prop.wear_goth_starcloak": {
+      "file": "models/prop.wear_goth_starcloak.glb"
+    },
+    "prop.wear_goth_tophat": {
+      "file": "models/prop.wear_goth_tophat.glb"
+    },
+    "prop.wear_goth_violetveil": {
+      "file": "models/prop.wear_goth_violetveil.glb"
+    },
+    "prop.wear_hat": {
+      "file": "models/prop.wear_hat.glb"
+    },
+    "prop.wear_mantle": {
+      "file": "models/prop.wear_mantle.glb"
+    },
+    "prop.wear_raincoat": {
+      "file": "models/prop.wear_raincoat.glb"
+    },
+    "prop.wear_roses": {
+      "file": "models/prop.wear_roses.glb"
+    },
+    "prop.wear_veil": {
+      "file": "models/prop.wear_veil.glb"
+    },
+    "prop.wear_velvet": {
+      "file": "models/prop.wear_velvet.glb"
+    },
+    "prop.wed_black": {
+      "file": "models/prop.wed_black.glb"
+    },
+    "prop.wed_cake_cupcakes": {
+      "file": "models/prop.wed_cake_cupcakes.glb"
+    },
+    "prop.wed_cake_forest": {
+      "file": "models/prop.wed_cake_forest.glb"
+    },
+    "prop.wed_cake_moon": {
+      "file": "models/prop.wed_cake_moon.glb"
+    },
+    "prop.wed_cake_tower": {
+      "file": "models/prop.wed_cake_tower.glb"
+    },
+    "prop.wed_dress_cape": {
+      "file": "models/prop.wed_dress_cape.glb"
+    },
+    "prop.wed_dress_gown": {
+      "file": "models/prop.wed_dress_gown.glb"
+    },
+    "prop.wed_dress_roses": {
+      "file": "models/prop.wed_dress_roses.glb"
+    },
+    "prop.wed_dress_veil": {
+      "file": "models/prop.wed_dress_veil.glb"
+    },
+    "prop.wed_flowers_dahlias": {
+      "file": "models/prop.wed_flowers_dahlias.glb"
+    },
+    "prop.wed_flowers_dried": {
+      "file": "models/prop.wed_flowers_dried.glb"
+    },
+    "prop.wed_flowers_roses": {
+      "file": "models/prop.wed_flowers_roses.glb"
+    },
+    "prop.wed_flowers_tulips": {
+      "file": "models/prop.wed_flowers_tulips.glb"
+    },
+    "prop.wed_invitations_rose": {
+      "file": "models/prop.wed_invitations_rose.glb"
+    },
+    "prop.wed_invitations_scroll": {
+      "file": "models/prop.wed_invitations_scroll.glb"
+    },
+    "prop.wed_invitations_silver": {
+      "file": "models/prop.wed_invitations_silver.glb"
+    },
+    "prop.wed_invitations_wax": {
+      "file": "models/prop.wed_invitations_wax.glb"
+    },
+    "prop.wed_lights_candles": {
+      "file": "models/prop.wed_lights_candles.glb"
+    },
+    "prop.wed_lights_chandeliers": {
+      "file": "models/prop.wed_lights_chandeliers.glb"
+    },
+    "prop.wed_lights_fireflies": {
+      "file": "models/prop.wed_lights_fireflies.glb"
+    },
+    "prop.wed_lights_lanterns": {
+      "file": "models/prop.wed_lights_lanterns.glb"
+    },
+    "prop.wed_menu_family": {
+      "file": "models/prop.wed_menu_family.glb"
+    },
+    "prop.wed_menu_friday": {
+      "file": "models/prop.wed_menu_friday.glb"
+    },
+    "prop.wed_menu_picnic": {
+      "file": "models/prop.wed_menu_picnic.glb"
+    },
+    "prop.wed_menu_tea": {
+      "file": "models/prop.wed_menu_tea.glb"
+    },
+    "prop.wed_music_box": {
+      "file": "models/prop.wed_music_box.glb"
+    },
+    "prop.wed_music_guitar": {
+      "file": "models/prop.wed_music_guitar.glb"
+    },
+    "prop.wed_music_piano": {
+      "file": "models/prop.wed_music_piano.glb"
+    },
+    "prop.wed_music_strings": {
+      "file": "models/prop.wed_music_strings.glb"
+    },
+    "prop.wed_planner": {
+      "file": "models/prop.wed_planner.glb"
+    },
+    "prop.wed_rings_metal": {
+      "file": "models/prop.wed_rings_metal.glb"
+    },
+    "prop.wed_rings_pair": {
+      "file": "models/prop.wed_rings_pair.glb"
+    },
+    "prop.wed_rings_silver": {
+      "file": "models/prop.wed_rings_silver.glb"
+    },
+    "prop.wed_rings_stone": {
+      "file": "models/prop.wed_rings_stone.glb"
+    },
+    "prop.wed_stand": {
+      "file": "models/prop.wed_stand.glb"
+    },
+    "prop.wed_step_left": {
+      "file": "models/prop.wed_step_left.glb"
+    },
+    "prop.wed_step_right": {
+      "file": "models/prop.wed_step_right.glb"
+    },
+    "prop.wed_suit_brocade": {
+      "file": "models/prop.wed_suit_brocade.glb"
+    },
+    "prop.wed_suit_classic": {
+      "file": "models/prop.wed_suit_classic.glb"
+    },
+    "prop.wed_suit_stripes": {
+      "file": "models/prop.wed_suit_stripes.glb"
+    },
+    "prop.wed_suit_velvet": {
+      "file": "models/prop.wed_suit_velvet.glb"
+    },
+    "prop.wed_tables_long": {
+      "file": "models/prop.wed_tables_long.glb"
+    },
+    "prop.wed_tables_low": {
+      "file": "models/prop.wed_tables_low.glb"
+    },
+    "prop.wed_tables_round": {
+      "file": "models/prop.wed_tables_round.glb"
+    },
+    "prop.well": {
+      "file": "models/prop.well.glb"
+    },
+    "room.karo_house.1": {
+      "file": "models/room.karo_house.1.glb"
+    },
+    "room.karo_house.2": {
+      "file": "models/room.karo_house.2.glb"
+    },
+    "room.karo_house.3": {
+      "file": "models/room.karo_house.3.glb"
+    },
+    "room.karo_house.4": {
+      "file": "models/room.karo_house.4.glb"
+    }
+  },
+  "images": {
+    "icon.arcade.bag": "icons/icon.arcade.bag.webp",
+    "icon.arcade.blockmoon": "icons/icon.arcade.blockmoon.webp",
+    "icon.arcade.cabinet": "icons/icon.arcade.cabinet.webp",
+    "icon.arcade.cathead": "icons/icon.arcade.cathead.webp",
+    "icon.arcade.cup": "icons/icon.arcade.cup.webp",
+    "icon.arcade.elyse": "icons/icon.arcade.elyse.webp",
+    "icon.arcade.fix_arcade": "icons/icon.arcade.fix_arcade.webp",
+    "icon.arcade.fix_console": "icons/icon.arcade.fix_console.webp",
+    "icon.arcade.fix_gamepad": "icons/icon.arcade.fix_gamepad.webp",
+    "icon.arcade.fix_handheld": "icons/icon.arcade.fix_handheld.webp",
+    "icon.arcade.fix_oldtv": "icons/icon.arcade.fix_oldtv.webp",
+    "icon.arcade.hands": "icons/icon.arcade.hands.webp",
+    "icon.arcade.karo_p2_black": "icons/icon.arcade.karo_p2_black.webp",
+    "icon.arcade.karo_p2_hoodie": "icons/icon.arcade.karo_p2_hoodie.webp",
+    "icon.arcade.karo_p2_jacket": "icons/icon.arcade.karo_p2_jacket.webp",
+    "icon.arcade.knight": "icons/icon.arcade.knight.webp",
+    "icon.arcade.mushroom": "icons/icon.arcade.mushroom.webp",
+    "icon.arcade.pan": "icons/icon.arcade.pan.webp",
+    "icon.arcade.penguins": "icons/icon.arcade.penguins.webp",
+    "icon.arcade.pot": "icons/icon.arcade.pot.webp",
+    "icon.arcade.puddle": "icons/icon.arcade.puddle.webp",
+    "icon.arcade.sheet": "icons/icon.arcade.sheet.webp",
+    "icon.arcade.shield": "icons/icon.arcade.shield.webp",
+    "icon.arcade.snakecat": "icons/icon.arcade.snakecat.webp",
+    "icon.arcade.stone": "icons/icon.arcade.stone.webp",
+    "icon.arcade.tony_p2_black": "icons/icon.arcade.tony_p2_black.webp",
+    "icon.arcade.tony_p2_hoodie": "icons/icon.arcade.tony_p2_hoodie.webp",
+    "icon.arcade.tony_p2_jacket": "icons/icon.arcade.tony_p2_jacket.webp",
+    "icon.arcade.tower": "icons/icon.arcade.tower.webp",
+    "icon.art_1": "icons/icon.art_1.webp",
+    "icon.art_2": "icons/icon.art_2.webp",
+    "icon.art_3": "icons/icon.art_3.webp",
+    "icon.art_4": "icons/icon.art_4.webp",
+    "icon.art_5": "icons/icon.art_5.webp",
+    "icon.art_6": "icons/icon.art_6.webp",
+    "icon.art_7": "icons/icon.art_7.webp",
+    "icon.art_8": "icons/icon.art_8.webp",
+    "icon.artroom_deco_1": "icons/icon.artroom_deco_1.webp",
+    "icon.artroom_deco_2": "icons/icon.artroom_deco_2.webp",
+    "icon.artroom_deco_3": "icons/icon.artroom_deco_3.webp",
+    "icon.artroom_deco_4": "icons/icon.artroom_deco_4.webp",
+    "icon.artroom_deco_5": "icons/icon.artroom_deco_5.webp",
+    "icon.artroom_deco_6": "icons/icon.artroom_deco_6.webp",
+    "icon.artroom_deco_7": "icons/icon.artroom_deco_7.webp",
+    "icon.artroom_deco_8": "icons/icon.artroom_deco_8.webp",
+    "icon.asia_1": "icons/icon.asia_1.webp",
+    "icon.asia_2": "icons/icon.asia_2.webp",
+    "icon.asia_3": "icons/icon.asia_3.webp",
+    "icon.asia_4": "icons/icon.asia_4.webp",
+    "icon.asia_5": "icons/icon.asia_5.webp",
+    "icon.asia_6": "icons/icon.asia_6.webp",
+    "icon.asia_7": "icons/icon.asia_7.webp",
+    "icon.asia_8": "icons/icon.asia_8.webp",
+    "icon.autumn_deco_1": "icons/icon.autumn_deco_1.webp",
+    "icon.autumn_deco_2": "icons/icon.autumn_deco_2.webp",
+    "icon.autumn_deco_3": "icons/icon.autumn_deco_3.webp",
+    "icon.autumn_deco_4": "icons/icon.autumn_deco_4.webp",
+    "icon.autumn_deco_5": "icons/icon.autumn_deco_5.webp",
+    "icon.autumn_deco_6": "icons/icon.autumn_deco_6.webp",
+    "icon.autumn_deco_7": "icons/icon.autumn_deco_7.webp",
+    "icon.autumn_deco_8": "icons/icon.autumn_deco_8.webp",
+    "icon.bakery_1": "icons/icon.bakery_1.webp",
+    "icon.bakery_2": "icons/icon.bakery_2.webp",
+    "icon.bakery_3": "icons/icon.bakery_3.webp",
+    "icon.bakery_4": "icons/icon.bakery_4.webp",
+    "icon.bakery_5": "icons/icon.bakery_5.webp",
+    "icon.bakery_6": "icons/icon.bakery_6.webp",
+    "icon.bakery_7": "icons/icon.bakery_7.webp",
+    "icon.bakery_8": "icons/icon.bakery_8.webp",
+    "icon.bench": "icons/icon.bench.webp",
+    "icon.blacklace_deco_1": "icons/icon.blacklace_deco_1.webp",
+    "icon.blacklace_deco_2": "icons/icon.blacklace_deco_2.webp",
+    "icon.blacklace_deco_3": "icons/icon.blacklace_deco_3.webp",
+    "icon.blacklace_deco_4": "icons/icon.blacklace_deco_4.webp",
+    "icon.blacklace_deco_5": "icons/icon.blacklace_deco_5.webp",
+    "icon.blacklace_deco_6": "icons/icon.blacklace_deco_6.webp",
+    "icon.blacklace_deco_7": "icons/icon.blacklace_deco_7.webp",
+    "icon.blacklace_deco_8": "icons/icon.blacklace_deco_8.webp",
+    "icon.book": "icons/icon.book.webp",
+    "icon.bouquet": "icons/icon.flower_6.webp",
+    "icon.bread": "icons/icon.bakery_3.webp",
+    "icon.brick": "icons/icon.stone_3.webp",
+    "icon.bridal_1": "icons/icon.bridal_1.webp",
+    "icon.bridal_2": "icons/icon.bridal_2.webp",
+    "icon.bridal_3": "icons/icon.bridal_3.webp",
+    "icon.bridal_4": "icons/icon.bridal_4.webp",
+    "icon.bridal_5": "icons/icon.bridal_5.webp",
+    "icon.bridal_6": "icons/icon.bridal_6.webp",
+    "icon.bridal_7": "icons/icon.bridal_7.webp",
+    "icon.bridal_8": "icons/icon.bridal_8.webp",
+    "icon.broom": "ui/ui.tool_broom.webp",
+    "icon.cafe_deco_1": "icons/icon.cafe_deco_1.webp",
+    "icon.cafe_deco_2": "icons/icon.cafe_deco_2.webp",
+    "icon.cafe_deco_3": "icons/icon.cafe_deco_3.webp",
+    "icon.cafe_deco_4": "icons/icon.cafe_deco_4.webp",
+    "icon.cafe_deco_5": "icons/icon.cafe_deco_5.webp",
+    "icon.cafe_deco_6": "icons/icon.cafe_deco_6.webp",
+    "icon.cafe_deco_7": "icons/icon.cafe_deco_7.webp",
+    "icon.cafe_deco_8": "icons/icon.cafe_deco_8.webp",
+    "icon.cake": "icons/icon.bakery_7.webp",
+    "icon.candle_1": "icons/icon.candle_1.webp",
+    "icon.candle_2": "icons/icon.candle_2.webp",
+    "icon.candle_3": "icons/icon.candle_3.webp",
+    "icon.candle_4": "icons/icon.candle_4.webp",
+    "icon.candle_5": "icons/icon.candle_5.webp",
+    "icon.candle_6": "icons/icon.candle_6.webp",
+    "icon.candle_7": "icons/icon.candle_7.webp",
+    "icon.candle_8": "icons/icon.candle_8.webp",
+    "icon.castle.1": "icons/icon.castle.1.webp",
+    "icon.castle.2": "icons/icon.castle.2.webp",
+    "icon.castle.3": "icons/icon.castle.3.webp",
+    "icon.catgear_deco_1": "icons/icon.catgear_deco_1.webp",
+    "icon.catgear_deco_2": "icons/icon.catgear_deco_2.webp",
+    "icon.catgear_deco_3": "icons/icon.catgear_deco_3.webp",
+    "icon.catgear_deco_4": "icons/icon.catgear_deco_4.webp",
+    "icon.catgear_deco_5": "icons/icon.catgear_deco_5.webp",
+    "icon.catgear_deco_6": "icons/icon.catgear_deco_6.webp",
+    "icon.catgear_deco_7": "icons/icon.catgear_deco_7.webp",
+    "icon.catgear_deco_8": "icons/icon.catgear_deco_8.webp",
+    "icon.cats_deco_1": "icons/icon.cats_deco_1.webp",
+    "icon.cats_deco_2": "icons/icon.cats_deco_2.webp",
+    "icon.cats_deco_3": "icons/icon.cats_deco_3.webp",
+    "icon.cats_deco_4": "icons/icon.cats_deco_4.webp",
+    "icon.cats_deco_5": "icons/icon.cats_deco_5.webp",
+    "icon.cats_deco_6": "icons/icon.cats_deco_6.webp",
+    "icon.cats_deco_7": "icons/icon.cats_deco_7.webp",
+    "icon.cats_deco_8": "icons/icon.cats_deco_8.webp",
+    "icon.cloth": "icons/icon.fabric_3.webp",
+    "icon.coffee": "icons/icon.coffee.webp",
+    "icon.coin": "ui/ui.coin.webp",
+    "icon.cone": "icons/icon.cone.webp",
+    "icon.cookie": "icons/icon.bakery_4.webp",
+    "icon.coop_deco_1": "icons/icon.coop_deco_1.webp",
+    "icon.coop_deco_2": "icons/icon.coop_deco_2.webp",
+    "icon.coop_deco_3": "icons/icon.coop_deco_3.webp",
+    "icon.coop_deco_4": "icons/icon.coop_deco_4.webp",
+    "icon.coop_deco_5": "icons/icon.coop_deco_5.webp",
+    "icon.coop_deco_6": "icons/icon.coop_deco_6.webp",
+    "icon.coop_deco_7": "icons/icon.coop_deco_7.webp",
+    "icon.coop_deco_8": "icons/icon.coop_deco_8.webp",
+    "icon.decor.anime_shelf": "icons/icon.decor.anime_shelf.webp",
+    "icon.decor.cuddle_sofa": "icons/icon.decor.cuddle_sofa.webp",
+    "icon.decor.floor_cushions": "icons/icon.decor.floor_cushions.webp",
+    "icon.decor.game_console": "icons/icon.decor.game_console.webp",
+    "icon.decor.gaming_tv": "icons/icon.decor.gaming_tv.webp",
+    "icon.decor.snack_table": "icons/icon.decor.snack_table.webp",
+    "icon.dish.bibimbap": "icons/icon.dish.bibimbap.webp",
+    "icon.dish.bulgogi": "icons/icon.dish.bulgogi.webp",
+    "icon.dish.bungeoppang": "icons/icon.dish.bungeoppang.webp",
+    "icon.dish.gimbap": "icons/icon.dish.gimbap.webp",
+    "icon.dish.gyoza": "icons/icon.dish.gyoza.webp",
+    "icon.dish.hotteok": "icons/icon.dish.hotteok.webp",
+    "icon.dish.japchae": "icons/icon.dish.japchae.webp",
+    "icon.dish.katsu_curry": "icons/icon.dish.katsu_curry.webp",
+    "icon.dish.kimchi_jjigae": "icons/icon.dish.kimchi_jjigae.webp",
+    "icon.dish.kitsune_udon": "icons/icon.dish.kitsune_udon.webp",
+    "icon.dish.okonomiyaki": "icons/icon.dish.okonomiyaki.webp",
+    "icon.dish.onigiri": "icons/icon.dish.onigiri.webp",
+    "icon.dish.ramen": "icons/icon.dish.ramen.webp",
+    "icon.dish.strawberry_mochi": "icons/icon.dish.strawberry_mochi.webp",
+    "icon.dish.takoyaki": "icons/icon.dish.takoyaki.webp",
+    "icon.dish.tteokbokki": "icons/icon.dish.tteokbokki.webp",
+    "icon.dogpark_deco_1": "icons/icon.dogpark_deco_1.webp",
+    "icon.dogpark_deco_2": "icons/icon.dogpark_deco_2.webp",
+    "icon.dogpark_deco_3": "icons/icon.dogpark_deco_3.webp",
+    "icon.dogpark_deco_4": "icons/icon.dogpark_deco_4.webp",
+    "icon.dogpark_deco_5": "icons/icon.dogpark_deco_5.webp",
+    "icon.dogpark_deco_6": "icons/icon.dogpark_deco_6.webp",
+    "icon.dogpark_deco_7": "icons/icon.dogpark_deco_7.webp",
+    "icon.dogpark_deco_8": "icons/icon.dogpark_deco_8.webp",
+    "icon.drill": "ui/ui.tool_drill.webp",
+    "icon.egg": "icons/icon.egg.webp",
+    "icon.energy": "ui/ui.energy.webp",
+    "icon.extra_moves": "icons/icon.extra_moves.webp",
+    "icon.fabric_1": "icons/icon.fabric_1.webp",
+    "icon.fabric_2": "icons/icon.fabric_2.webp",
+    "icon.fabric_3": "icons/icon.fabric_3.webp",
+    "icon.fabric_4": "icons/icon.fabric_4.webp",
+    "icon.fabric_5": "icons/icon.fabric_5.webp",
+    "icon.fabric_6": "icons/icon.fabric_6.webp",
+    "icon.fabric_7": "icons/icon.fabric_7.webp",
+    "icon.fabric_8": "icons/icon.fabric_8.webp",
+    "icon.face.alwaysabunny.happy": "faces/icon.face.alwaysabunny.happy.webp",
+    "icon.face.alwaysabunny.neutral": "faces/icon.face.alwaysabunny.neutral.webp",
+    "icon.face.arctic.happy": "faces/icon.face.arctic.happy.webp",
+    "icon.face.arctic.neutral": "faces/icon.face.arctic.neutral.webp",
+    "icon.face.cold.happy": "faces/icon.face.cold.happy.webp",
+    "icon.face.cold.neutral": "faces/icon.face.cold.neutral.webp",
+    "icon.face.crisman.happy": "faces/icon.face.crisman.happy.webp",
+    "icon.face.crisman.neutral": "faces/icon.face.crisman.neutral.webp",
+    "icon.face.ekko.happy": "faces/icon.face.ekko.happy.webp",
+    "icon.face.ekko.neutral": "faces/icon.face.ekko.neutral.webp",
+    "icon.face.elyse.happy": "faces/icon.face.elyse.happy.webp",
+    "icon.face.elyse.neutral": "faces/icon.face.elyse.neutral.webp",
+    "icon.face.filo.happy": "faces/icon.face.filo.happy.webp",
+    "icon.face.filo.neutral": "faces/icon.face.filo.neutral.webp",
+    "icon.face.graci.happy": "faces/icon.face.graci.happy.webp",
+    "icon.face.graci.neutral": "faces/icon.face.graci.neutral.webp",
+    "icon.face.jason.happy": "faces/icon.face.jason.happy.webp",
+    "icon.face.jason.neutral": "faces/icon.face.jason.neutral.webp",
+    "icon.face.jean.happy": "faces/icon.face.jean.happy.webp",
+    "icon.face.jean.neutral": "faces/icon.face.jean.neutral.webp",
+    "icon.face.karo.happy": "faces/icon.face.karo.happy.webp",
+    "icon.face.karo.neutral": "faces/icon.face.karo.neutral.webp",
+    "icon.face.laly.happy": "faces/icon.face.laly.happy.webp",
+    "icon.face.laly.neutral": "faces/icon.face.laly.neutral.webp",
+    "icon.face.leox.happy": "faces/icon.face.leox.happy.webp",
+    "icon.face.leox.neutral": "faces/icon.face.leox.neutral.webp",
+    "icon.face.lexx.happy": "faces/icon.face.lexx.happy.webp",
+    "icon.face.lexx.neutral": "faces/icon.face.lexx.neutral.webp",
+    "icon.face.onemaru.happy": "faces/icon.face.onemaru.happy.webp",
+    "icon.face.onemaru.neutral": "faces/icon.face.onemaru.neutral.webp",
+    "icon.face.ramastol.happy": "faces/icon.face.ramastol.happy.webp",
+    "icon.face.ramastol.neutral": "faces/icon.face.ramastol.neutral.webp",
+    "icon.face.rick.happy": "faces/icon.face.rick.happy.webp",
+    "icon.face.rick.neutral": "faces/icon.face.rick.neutral.webp",
+    "icon.face.sophie.happy": "faces/icon.face.sophie.happy.webp",
+    "icon.face.sophie.neutral": "faces/icon.face.sophie.neutral.webp",
+    "icon.face.tony.happy": "faces/icon.face.tony.happy.webp",
+    "icon.face.tony.neutral": "faces/icon.face.tony.neutral.webp",
+    "icon.face.zaphiruz.happy": "faces/icon.face.zaphiruz.happy.webp",
+    "icon.face.zaphiruz.neutral": "faces/icon.face.zaphiruz.neutral.webp",
+    "icon.face.zven.happy": "faces/icon.face.zven.happy.webp",
+    "icon.face.zven.neutral": "faces/icon.face.zven.neutral.webp",
+    "icon.fish": "icons/icon.fish.webp",
+    "icon.flag": "icons/icon.flag.webp",
+    "icon.flower_1": "icons/icon.flower_1.webp",
+    "icon.flower_2": "icons/icon.flower_2.webp",
+    "icon.flower_3": "icons/icon.flower_3.webp",
+    "icon.flower_4": "icons/icon.flower_4.webp",
+    "icon.flower_5": "icons/icon.flower_5.webp",
+    "icon.flower_6": "icons/icon.flower_6.webp",
+    "icon.flower_7": "icons/icon.flower_7.webp",
+    "icon.flower_8": "icons/icon.flower_8.webp",
+    "icon.flowerpot": "pieces/piece.match3.pot.webp",
+    "icon.gamer_deco_1": "icons/icon.gamer_deco_1.webp",
+    "icon.gamer_deco_2": "icons/icon.gamer_deco_2.webp",
+    "icon.gamer_deco_3": "icons/icon.gamer_deco_3.webp",
+    "icon.gamer_deco_4": "icons/icon.gamer_deco_4.webp",
+    "icon.gamer_deco_5": "icons/icon.gamer_deco_5.webp",
+    "icon.gamer_deco_6": "icons/icon.gamer_deco_6.webp",
+    "icon.gamer_deco_7": "icons/icon.gamer_deco_7.webp",
+    "icon.gamer_deco_8": "icons/icon.gamer_deco_8.webp",
+    "icon.garden_deco_1": "icons/icon.garden_deco_1.webp",
+    "icon.garden_deco_2": "icons/icon.garden_deco_2.webp",
+    "icon.garden_deco_3": "icons/icon.garden_deco_3.webp",
+    "icon.garden_deco_4": "icons/icon.garden_deco_4.webp",
+    "icon.garden_deco_5": "icons/icon.garden_deco_5.webp",
+    "icon.garden_deco_6": "icons/icon.garden_deco_6.webp",
+    "icon.garden_deco_7": "icons/icon.garden_deco_7.webp",
+    "icon.garden_deco_8": "icons/icon.garden_deco_8.webp",
+    "icon.gem": "icons/icon.gem.webp",
+    "icon.gift": "ui/ui.gift.webp",
+    "icon.glass": "icons/icon.glass.webp",
+    "icon.golden_screw": "ui/ui.golden_screw.webp",
+    "icon.goth.bat": "icons/icon.goth.bat.webp",
+    "icon.goth.card": "icons/icon.goth.card.webp",
+    "icon.goth.door": "icons/icon.goth.door.webp",
+    "icon.goth.flask_00": "icons/icon.goth.flask_00.webp",
+    "icon.goth.flask_01": "icons/icon.goth.flask_01.webp",
+    "icon.goth.flask_02": "icons/icon.goth.flask_02.webp",
+    "icon.goth.flask_10": "icons/icon.goth.flask_10.webp",
+    "icon.goth.flask_11": "icons/icon.goth.flask_11.webp",
+    "icon.goth.flask_12": "icons/icon.goth.flask_12.webp",
+    "icon.goth.flask_20": "icons/icon.goth.flask_20.webp",
+    "icon.goth.flask_21": "icons/icon.goth.flask_21.webp",
+    "icon.goth.flask_22": "icons/icon.goth.flask_22.webp",
+    "icon.goth.flask_30": "icons/icon.goth.flask_30.webp",
+    "icon.goth.flask_31": "icons/icon.goth.flask_31.webp",
+    "icon.goth.flask_32": "icons/icon.goth.flask_32.webp",
+    "icon.goth.flask_40": "icons/icon.goth.flask_40.webp",
+    "icon.goth.flask_41": "icons/icon.goth.flask_41.webp",
+    "icon.goth.flask_42": "icons/icon.goth.flask_42.webp",
+    "icon.goth.ghost": "icons/icon.goth.ghost.webp",
+    "icon.goth.glass": "icons/icon.goth.glass.webp",
+    "icon.goth.karo_lace": "icons/icon.goth.karo_lace.webp",
+    "icon.goth.karo_midnight": "icons/icon.goth.karo_midnight.webp",
+    "icon.goth.karo_stripes": "icons/icon.goth.karo_stripes.webp",
+    "icon.goth.karo_velvet": "icons/icon.goth.karo_velvet.webp",
+    "icon.goth.key": "icons/icon.goth.key.webp",
+    "icon.goth.moon": "icons/icon.goth.moon.webp",
+    "icon.goth.moth": "icons/icon.goth.moth.webp",
+    "icon.goth.odette": "icons/icon.goth.odette.webp",
+    "icon.goth.piano": "icons/icon.goth.piano.webp",
+    "icon.goth.potions": "icons/icon.goth.potions.webp",
+    "icon.goth.spider": "icons/icon.goth.spider.webp",
+    "icon.goth.tarot": "icons/icon.goth.tarot.webp",
+    "icon.goth.tony_lace": "icons/icon.goth.tony_lace.webp",
+    "icon.goth.tony_midnight": "icons/icon.goth.tony_midnight.webp",
+    "icon.goth.tony_stripes": "icons/icon.goth.tony_stripes.webp",
+    "icon.goth.tony_velvet": "icons/icon.goth.tony_velvet.webp",
+    "icon.goth.wall": "icons/icon.goth.wall.webp",
+    "icon.gothgarden_deco_1": "icons/icon.gothgarden_deco_1.webp",
+    "icon.gothgarden_deco_2": "icons/icon.gothgarden_deco_2.webp",
+    "icon.gothgarden_deco_3": "icons/icon.gothgarden_deco_3.webp",
+    "icon.gothgarden_deco_4": "icons/icon.gothgarden_deco_4.webp",
+    "icon.gothgarden_deco_5": "icons/icon.gothgarden_deco_5.webp",
+    "icon.gothgarden_deco_6": "icons/icon.gothgarden_deco_6.webp",
+    "icon.gothgarden_deco_7": "icons/icon.gothgarden_deco_7.webp",
+    "icon.gothgarden_deco_8": "icons/icon.gothgarden_deco_8.webp",
+    "icon.gothhome_deco_1": "icons/icon.gothhome_deco_1.webp",
+    "icon.gothhome_deco_2": "icons/icon.gothhome_deco_2.webp",
+    "icon.gothhome_deco_3": "icons/icon.gothhome_deco_3.webp",
+    "icon.gothhome_deco_4": "icons/icon.gothhome_deco_4.webp",
+    "icon.gothhome_deco_5": "icons/icon.gothhome_deco_5.webp",
+    "icon.gothhome_deco_6": "icons/icon.gothhome_deco_6.webp",
+    "icon.gothhome_deco_7": "icons/icon.gothhome_deco_7.webp",
+    "icon.gothhome_deco_8": "icons/icon.gothhome_deco_8.webp",
+    "icon.gothparlor_deco_1": "icons/icon.gothparlor_deco_1.webp",
+    "icon.gothparlor_deco_2": "icons/icon.gothparlor_deco_2.webp",
+    "icon.gothparlor_deco_3": "icons/icon.gothparlor_deco_3.webp",
+    "icon.gothparlor_deco_4": "icons/icon.gothparlor_deco_4.webp",
+    "icon.gothparlor_deco_5": "icons/icon.gothparlor_deco_5.webp",
+    "icon.gothparlor_deco_6": "icons/icon.gothparlor_deco_6.webp",
+    "icon.gothparlor_deco_7": "icons/icon.gothparlor_deco_7.webp",
+    "icon.gothparlor_deco_8": "icons/icon.gothparlor_deco_8.webp",
+    "icon.hammer": "ui/ui.tool_hammer.webp",
+    "icon.heart": "ui/ui.heart.webp",
+    "icon.herb_1": "icons/icon.herb_1.webp",
+    "icon.herb_2": "icons/icon.herb_2.webp",
+    "icon.herb_3": "icons/icon.herb_3.webp",
+    "icon.herb_4": "icons/icon.herb_4.webp",
+    "icon.herb_5": "icons/icon.herb_5.webp",
+    "icon.herb_6": "icons/icon.herb_6.webp",
+    "icon.herb_7": "icons/icon.herb_7.webp",
+    "icon.herb_8": "icons/icon.herb_8.webp",
+    "icon.hoop": "icons/icon.hoop.webp",
+    "icon.key": "ui/ui.key.webp",
+    "icon.lamp": "icons/icon.lamp.webp",
+    "icon.lamp_1": "icons/icon.lamp_1.webp",
+    "icon.lamp_2": "icons/icon.lamp_2.webp",
+    "icon.lamp_3": "icons/icon.lamp_3.webp",
+    "icon.lamp_4": "icons/icon.lamp_4.webp",
+    "icon.lamp_5": "icons/icon.lamp_5.webp",
+    "icon.lamp_6": "icons/icon.lamp_6.webp",
+    "icon.lamp_7": "icons/icon.lamp_7.webp",
+    "icon.lamp_8": "icons/icon.lamp_8.webp",
+    "icon.letter": "ui/ui.letter.webp",
+    "icon.littleband_deco_1": "icons/icon.littleband_deco_1.webp",
+    "icon.littleband_deco_2": "icons/icon.littleband_deco_2.webp",
+    "icon.littleband_deco_3": "icons/icon.littleband_deco_3.webp",
+    "icon.littleband_deco_4": "icons/icon.littleband_deco_4.webp",
+    "icon.littleband_deco_5": "icons/icon.littleband_deco_5.webp",
+    "icon.littleband_deco_6": "icons/icon.littleband_deco_6.webp",
+    "icon.littleband_deco_7": "icons/icon.littleband_deco_7.webp",
+    "icon.littleband_deco_8": "icons/icon.littleband_deco_8.webp",
+    "icon.magnet": "ui/ui.tool_magnet.webp",
+    "icon.moontable_deco_1": "icons/icon.moontable_deco_1.webp",
+    "icon.moontable_deco_2": "icons/icon.moontable_deco_2.webp",
+    "icon.moontable_deco_3": "icons/icon.moontable_deco_3.webp",
+    "icon.moontable_deco_4": "icons/icon.moontable_deco_4.webp",
+    "icon.moontable_deco_5": "icons/icon.moontable_deco_5.webp",
+    "icon.moontable_deco_6": "icons/icon.moontable_deco_6.webp",
+    "icon.moontable_deco_7": "icons/icon.moontable_deco_7.webp",
+    "icon.moontable_deco_8": "icons/icon.moontable_deco_8.webp",
+    "icon.music_deco_1": "icons/icon.music_deco_1.webp",
+    "icon.music_deco_2": "icons/icon.music_deco_2.webp",
+    "icon.music_deco_3": "icons/icon.music_deco_3.webp",
+    "icon.music_deco_4": "icons/icon.music_deco_4.webp",
+    "icon.music_deco_5": "icons/icon.music_deco_5.webp",
+    "icon.music_deco_6": "icons/icon.music_deco_6.webp",
+    "icon.music_deco_7": "icons/icon.music_deco_7.webp",
+    "icon.music_deco_8": "icons/icon.music_deco_8.webp",
+    "icon.part.batter": "icons/icon.part.batter.webp",
+    "icon.part.beef": "icons/icon.part.beef.webp",
+    "icon.part.bonito_flakes": "icons/icon.part.bonito_flakes.webp",
+    "icon.part.broth": "icons/icon.part.broth.webp",
+    "icon.part.brown_sugar": "icons/icon.part.brown_sugar.webp",
+    "icon.part.cabbage": "icons/icon.part.cabbage.webp",
+    "icon.part.carrot": "icons/icon.part.carrot.webp",
+    "icon.part.cinnamon": "icons/icon.part.cinnamon.webp",
+    "icon.part.curry": "icons/icon.part.curry.webp",
+    "icon.part.dough": "icons/icon.part.dough.webp",
+    "icon.part.egg": "icons/icon.part.egg.webp",
+    "icon.part.fish_cake": "icons/icon.part.fish_cake.webp",
+    "icon.part.fish_mold": "icons/icon.part.fish_mold.webp",
+    "icon.part.fried_tofu": "icons/icon.part.fried_tofu.webp",
+    "icon.part.glass_noodles": "icons/icon.part.glass_noodles.webp",
+    "icon.part.gochujang": "icons/icon.part.gochujang.webp",
+    "icon.part.green_onion": "icons/icon.part.green_onion.webp",
+    "icon.part.kimchi": "icons/icon.part.kimchi.webp",
+    "icon.part.lettuce": "icons/icon.part.lettuce.webp",
+    "icon.part.mayonnaise": "icons/icon.part.mayonnaise.webp",
+    "icon.part.noodles": "icons/icon.part.noodles.webp",
+    "icon.part.octopus": "icons/icon.part.octopus.webp",
+    "icon.part.peanuts": "icons/icon.part.peanuts.webp",
+    "icon.part.pear": "icons/icon.part.pear.webp",
+    "icon.part.pickles": "icons/icon.part.pickles.webp",
+    "icon.part.pork": "icons/icon.part.pork.webp",
+    "icon.part.pork_cutlet": "icons/icon.part.pork_cutlet.webp",
+    "icon.part.radish": "icons/icon.part.radish.webp",
+    "icon.part.red_bean": "icons/icon.part.red_bean.webp",
+    "icon.part.rice": "icons/icon.part.rice.webp",
+    "icon.part.rice_cakes": "icons/icon.part.rice_cakes.webp",
+    "icon.part.rice_flour": "icons/icon.part.rice_flour.webp",
+    "icon.part.salmon": "icons/icon.part.salmon.webp",
+    "icon.part.sauce": "icons/icon.part.sauce.webp",
+    "icon.part.seaweed": "icons/icon.part.seaweed.webp",
+    "icon.part.sesame": "icons/icon.part.sesame.webp",
+    "icon.part.soy_sauce": "icons/icon.part.soy_sauce.webp",
+    "icon.part.spinach": "icons/icon.part.spinach.webp",
+    "icon.part.strawberry": "icons/icon.part.strawberry.webp",
+    "icon.part.tofu": "icons/icon.part.tofu.webp",
+    "icon.part.udon": "icons/icon.part.udon.webp",
+    "icon.part.vegetables": "icons/icon.part.vegetables.webp",
+    "icon.part.wrapper": "icons/icon.part.wrapper.webp",
+    "icon.paw": "icons/icon.paw.webp",
+    "icon.pet.cat.1": "icons/icon.pet.cat.1.webp",
+    "icon.pet.cat.2": "icons/icon.pet.cat.2.webp",
+    "icon.pet.cat.3": "icons/icon.pet.cat.3.webp",
+    "icon.pet.cat.4": "icons/icon.pet.cat.4.webp",
+    "icon.pet.dog.1": "icons/icon.pet.dog.1.webp",
+    "icon.pet.dog.2": "icons/icon.pet.dog.2.webp",
+    "icon.pet.dog.3": "icons/icon.pet.dog.3.webp",
+    "icon.pet.dog.4": "icons/icon.pet.dog.4.webp",
+    "icon.pet.duck.1": "icons/icon.pet.duck.1.webp",
+    "icon.pet.duck.2": "icons/icon.pet.duck.2.webp",
+    "icon.pet.duck.3": "icons/icon.pet.duck.3.webp",
+    "icon.pet.duck.4": "icons/icon.pet.duck.4.webp",
+    "icon.pet.hen.1": "icons/icon.pet.hen.1.webp",
+    "icon.pet.hen.2": "icons/icon.pet.hen.2.webp",
+    "icon.pet.hen.3": "icons/icon.pet.hen.3.webp",
+    "icon.pet.hen.4": "icons/icon.pet.hen.4.webp",
+    "icon.pet.hen.5": "icons/icon.pet.hen.5.webp",
+    "icon.pet.hen.6": "icons/icon.pet.hen.6.webp",
+    "icon.pet.rabbit.1": "icons/icon.pet.rabbit.1.webp",
+    "icon.pet.rabbit.2": "icons/icon.pet.rabbit.2.webp",
+    "icon.pet.rabbit.3": "icons/icon.pet.rabbit.3.webp",
+    "icon.pet.rabbit.4": "icons/icon.pet.rabbit.4.webp",
+    "icon.pet.rooster": "icons/icon.pet.rooster.webp",
+    "icon.pet_1": "icons/icon.pet_1.webp",
+    "icon.pet_2": "icons/icon.pet_2.webp",
+    "icon.pet_3": "icons/icon.pet_3.webp",
+    "icon.pet_4": "icons/icon.pet_4.webp",
+    "icon.pet_5": "icons/icon.pet_5.webp",
+    "icon.pet_6": "icons/icon.pet_6.webp",
+    "icon.pet_7": "icons/icon.pet_7.webp",
+    "icon.pet_8": "icons/icon.pet_8.webp",
+    "icon.pet_brush": "icons/icon.pet_brush.webp",
+    "icon.pixel_1": "icons/icon.pixel_1.webp",
+    "icon.pixel_2": "icons/icon.pixel_2.webp",
+    "icon.pixel_3": "icons/icon.pixel_3.webp",
+    "icon.pixel_4": "icons/icon.pixel_4.webp",
+    "icon.pixel_5": "icons/icon.pixel_5.webp",
+    "icon.pixel_6": "icons/icon.pixel_6.webp",
+    "icon.pixel_7": "icons/icon.pixel_7.webp",
+    "icon.pixel_8": "icons/icon.pixel_8.webp",
+    "icon.plan": "ui/ui.plan.webp",
+    "icon.plank": "icons/icon.wood_3.webp",
+    "icon.planner": "icons/icon.planner.webp",
+    "icon.potion": "icons/icon.herb_5.webp",
+    "icon.rainbow": "pieces/piece.match3.rainbow.webp",
+    "icon.ring": "icons/icon.ring.webp",
+    "icon.road_deco_1": "icons/icon.road_deco_1.webp",
+    "icon.road_deco_2": "icons/icon.road_deco_2.webp",
+    "icon.road_deco_3": "icons/icon.road_deco_3.webp",
+    "icon.road_deco_4": "icons/icon.road_deco_4.webp",
+    "icon.road_deco_5": "icons/icon.road_deco_5.webp",
+    "icon.road_deco_6": "icons/icon.road_deco_6.webp",
+    "icon.road_deco_7": "icons/icon.road_deco_7.webp",
+    "icon.road_deco_8": "icons/icon.road_deco_8.webp",
+    "icon.rocket": "pieces/piece.match3.rocket_v.webp",
+    "icon.rose": "icons/icon.rose.webp",
+    "icon.screwdriver": "icons/icon.screwdriver.webp",
+    "icon.seeds": "icons/icon.seeds.webp",
+    "icon.shuffle": "icons/icon.shuffle.webp",
+    "icon.sophie_deco_1": "icons/icon.sophie_deco_1.webp",
+    "icon.sophie_deco_2": "icons/icon.sophie_deco_2.webp",
+    "icon.sophie_deco_3": "icons/icon.sophie_deco_3.webp",
+    "icon.sophie_deco_4": "icons/icon.sophie_deco_4.webp",
+    "icon.sophie_deco_5": "icons/icon.sophie_deco_5.webp",
+    "icon.sophie_deco_6": "icons/icon.sophie_deco_6.webp",
+    "icon.sophie_deco_7": "icons/icon.sophie_deco_7.webp",
+    "icon.sophie_deco_8": "icons/icon.sophie_deco_8.webp",
+    "icon.spring_deco_1": "icons/icon.spring_deco_1.webp",
+    "icon.spring_deco_2": "icons/icon.spring_deco_2.webp",
+    "icon.spring_deco_3": "icons/icon.spring_deco_3.webp",
+    "icon.spring_deco_4": "icons/icon.spring_deco_4.webp",
+    "icon.spring_deco_5": "icons/icon.spring_deco_5.webp",
+    "icon.spring_deco_6": "icons/icon.spring_deco_6.webp",
+    "icon.spring_deco_7": "icons/icon.spring_deco_7.webp",
+    "icon.spring_deco_8": "icons/icon.spring_deco_8.webp",
+    "icon.star": "icons/icon.star.webp",
+    "icon.stars_deco_1": "icons/icon.stars_deco_1.webp",
+    "icon.stars_deco_2": "icons/icon.stars_deco_2.webp",
+    "icon.stars_deco_3": "icons/icon.stars_deco_3.webp",
+    "icon.stars_deco_4": "icons/icon.stars_deco_4.webp",
+    "icon.stars_deco_5": "icons/icon.stars_deco_5.webp",
+    "icon.stars_deco_6": "icons/icon.stars_deco_6.webp",
+    "icon.stars_deco_7": "icons/icon.stars_deco_7.webp",
+    "icon.stars_deco_8": "icons/icon.stars_deco_8.webp",
+    "icon.step_left": "icons/icon.step_left.webp",
+    "icon.step_right": "icons/icon.step_right.webp",
+    "icon.stone": "icons/icon.stone_2.webp",
+    "icon.stone_1": "icons/icon.stone_1.webp",
+    "icon.stone_2": "icons/icon.stone_2.webp",
+    "icon.stone_3": "icons/icon.stone_3.webp",
+    "icon.stone_4": "icons/icon.stone_4.webp",
+    "icon.stone_5": "icons/icon.stone_5.webp",
+    "icon.stone_6": "icons/icon.stone_6.webp",
+    "icon.stone_7": "icons/icon.stone_7.webp",
+    "icon.stone_8": "icons/icon.stone_8.webp",
+    "icon.studio.baton": "icons/icon.studio.baton.webp",
+    "icon.studio.by_alwaysabunny": "icons/icon.studio.by_alwaysabunny.webp",
+    "icon.studio.by_arctic": "icons/icon.studio.by_arctic.webp",
+    "icon.studio.by_badger": "icons/icon.studio.by_badger.webp",
+    "icon.studio.by_cold": "icons/icon.studio.by_cold.webp",
+    "icon.studio.by_crisman": "icons/icon.studio.by_crisman.webp",
+    "icon.studio.by_ekko": "icons/icon.studio.by_ekko.webp",
+    "icon.studio.by_elyse": "icons/icon.studio.by_elyse.webp",
+    "icon.studio.by_filo": "icons/icon.studio.by_filo.webp",
+    "icon.studio.by_goose": "icons/icon.studio.by_goose.webp",
+    "icon.studio.by_graci": "icons/icon.studio.by_graci.webp",
+    "icon.studio.by_jason": "icons/icon.studio.by_jason.webp",
+    "icon.studio.by_jean": "icons/icon.studio.by_jean.webp",
+    "icon.studio.by_laly": "icons/icon.studio.by_laly.webp",
+    "icon.studio.by_last": "icons/icon.studio.by_last.webp",
+    "icon.studio.by_leox": "icons/icon.studio.by_leox.webp",
+    "icon.studio.by_lexx": "icons/icon.studio.by_lexx.webp",
+    "icon.studio.by_onemaru": "icons/icon.studio.by_onemaru.webp",
+    "icon.studio.by_ramastol": "icons/icon.studio.by_ramastol.webp",
+    "icon.studio.by_rick": "icons/icon.studio.by_rick.webp",
+    "icon.studio.by_sophie": "icons/icon.studio.by_sophie.webp",
+    "icon.studio.by_tony": "icons/icon.studio.by_tony.webp",
+    "icon.studio.by_zaphiruz": "icons/icon.studio.by_zaphiruz.webp",
+    "icon.studio.glass": "icons/icon.studio.glass.webp",
+    "icon.studio.karo_art_apron": "icons/icon.studio.karo_art_apron.webp",
+    "icon.studio.karo_art_black": "icons/icon.studio.karo_art_black.webp",
+    "icon.studio.karo_art_shirt": "icons/icon.studio.karo_art_shirt.webp",
+    "icon.studio.notes": "icons/icon.studio.notes.webp",
+    "icon.studio.palette": "icons/icon.studio.palette.webp",
+    "icon.studio.pots": "icons/icon.studio.pots.webp",
+    "icon.studio.scissors": "icons/icon.studio.scissors.webp",
+    "icon.studio.sophie_art_smock": "icons/icon.studio.sophie_art_smock.webp",
+    "icon.studio.tony_art_apron": "icons/icon.studio.tony_art_apron.webp",
+    "icon.studio.tony_art_black": "icons/icon.studio.tony_art_black.webp",
+    "icon.studio.tony_art_shirt": "icons/icon.studio.tony_art_shirt.webp",
+    "icon.studio.wheel": "icons/icon.studio.wheel.webp",
+    "icon.table.bento": "icons/icon.table.bento.webp",
+    "icon.table.karo_mt_apron": "icons/icon.table.karo_mt_apron.webp",
+    "icon.table.karo_mt_jacket": "icons/icon.table.karo_mt_jacket.webp",
+    "icon.table.lamp": "icons/icon.table.lamp.webp",
+    "icon.table.lid": "icons/icon.table.lid.webp",
+    "icon.table.menu": "icons/icon.table.menu.webp",
+    "icon.table.pan": "icons/icon.table.pan.webp",
+    "icon.table.tony_mt_apron": "icons/icon.table.tony_mt_apron.webp",
+    "icon.table.tony_mt_jacket": "icons/icon.table.tony_mt_jacket.webp",
+    "icon.tea": "icons/icon.herb_4.webp",
+    "icon.thread": "icons/icon.fabric_1.webp",
+    "icon.touch.bench": "icons/icon.touch.bench.webp",
+    "icon.touch.corner": "icons/icon.touch.corner.webp",
+    "icon.touch.fence": "icons/icon.touch.fence.webp",
+    "icon.touch.flowers": "icons/icon.touch.flowers.webp",
+    "icon.touch.lights": "icons/icon.touch.lights.webp",
+    "icon.touch.sign": "icons/icon.touch.sign.webp",
+    "icon.toy_1": "icons/icon.toy_1.webp",
+    "icon.toy_2": "icons/icon.toy_2.webp",
+    "icon.toy_3": "icons/icon.toy_3.webp",
+    "icon.toy_4": "icons/icon.toy_4.webp",
+    "icon.toy_5": "icons/icon.toy_5.webp",
+    "icon.toy_6": "icons/icon.toy_6.webp",
+    "icon.toy_7": "icons/icon.toy_7.webp",
+    "icon.toy_8": "icons/icon.toy_8.webp",
+    "icon.toy_box": "icons/icon.toy_box.webp",
+    "icon.tulips": "icons/icon.flower_5.webp",
+    "icon.tuna": "icons/icon.tuna.webp",
+    "icon.velvet_1": "icons/icon.velvet_1.webp",
+    "icon.velvet_2": "icons/icon.velvet_2.webp",
+    "icon.velvet_3": "icons/icon.velvet_3.webp",
+    "icon.velvet_4": "icons/icon.velvet_4.webp",
+    "icon.velvet_5": "icons/icon.velvet_5.webp",
+    "icon.velvet_6": "icons/icon.velvet_6.webp",
+    "icon.velvet_7": "icons/icon.velvet_7.webp",
+    "icon.velvet_8": "icons/icon.velvet_8.webp",
+    "icon.violet_deco_1": "icons/icon.violet_deco_1.webp",
+    "icon.violet_deco_2": "icons/icon.violet_deco_2.webp",
+    "icon.violet_deco_3": "icons/icon.violet_deco_3.webp",
+    "icon.violet_deco_4": "icons/icon.violet_deco_4.webp",
+    "icon.violet_deco_5": "icons/icon.violet_deco_5.webp",
+    "icon.violet_deco_6": "icons/icon.violet_deco_6.webp",
+    "icon.violet_deco_7": "icons/icon.violet_deco_7.webp",
+    "icon.violet_deco_8": "icons/icon.violet_deco_8.webp",
+    "icon.wear.bandana": "icons/icon.wear.bandana.webp",
+    "icon.wear.black": "icons/icon.wear.black.webp",
+    "icon.wear.bow": "icons/icon.wear.bow.webp",
+    "icon.wear.bowtie": "icons/icon.wear.bowtie.webp",
+    "icon.wear.cape": "icons/icon.wear.cape.webp",
+    "icon.wear.collar": "icons/icon.wear.collar.webp",
+    "icon.wear.crown": "icons/icon.wear.crown.webp",
+    "icon.wear.goth_art_beret": "icons/icon.wear.goth_art_beret.webp",
+    "icon.wear.goth_bats": "icons/icon.wear.goth_bats.webp",
+    "icon.wear.goth_batwings": "icons/icon.wear.goth_batwings.webp",
+    "icon.wear.goth_choker": "icons/icon.wear.goth_choker.webp",
+    "icon.wear.goth_cloak": "icons/icon.wear.goth_cloak.webp",
+    "icon.wear.goth_mooncrown": "icons/icon.wear.goth_mooncrown.webp",
+    "icon.wear.goth_mt_catcap": "icons/icon.wear.goth_mt_catcap.webp",
+    "icon.wear.goth_mt_headband": "icons/icon.wear.goth_mt_headband.webp",
+    "icon.wear.goth_p2_glasses": "icons/icon.wear.goth_p2_glasses.webp",
+    "icon.wear.goth_p2_headset": "icons/icon.wear.goth_p2_headset.webp",
+    "icon.wear.goth_ruff": "icons/icon.wear.goth_ruff.webp",
+    "icon.wear.goth_starcloak": "icons/icon.wear.goth_starcloak.webp",
+    "icon.wear.goth_tophat": "icons/icon.wear.goth_tophat.webp",
+    "icon.wear.goth_violetveil": "icons/icon.wear.goth_violetveil.webp",
+    "icon.wear.hat": "icons/icon.wear.hat.webp",
+    "icon.wear.raincoat": "icons/icon.wear.raincoat.webp",
+    "icon.wear.roses": "icons/icon.wear.roses.webp",
+    "icon.wear.veil": "icons/icon.wear.veil.webp",
+    "icon.wear.velvet": "icons/icon.wear.velvet.webp",
+    "icon.wed.blank": "icons/icon.wed.blank.webp",
+    "icon.wed.cake.cupcakes": "icons/icon.wed.cake.cupcakes.webp",
+    "icon.wed.cake.forest": "icons/icon.wed.cake.forest.webp",
+    "icon.wed.cake.moon": "icons/icon.wed.cake.moon.webp",
+    "icon.wed.cake.tower": "icons/icon.wed.cake.tower.webp",
+    "icon.wed.dress.cape": "icons/icon.wed.dress.cape.webp",
+    "icon.wed.dress.gown": "icons/icon.wed.dress.gown.webp",
+    "icon.wed.dress.roses": "icons/icon.wed.dress.roses.webp",
+    "icon.wed.dress.veil": "icons/icon.wed.dress.veil.webp",
+    "icon.wed.flowers.dahlias": "icons/icon.wed.flowers.dahlias.webp",
+    "icon.wed.flowers.dried": "icons/icon.wed.flowers.dried.webp",
+    "icon.wed.flowers.roses": "icons/icon.wed.flowers.roses.webp",
+    "icon.wed.flowers.tulips": "icons/icon.wed.flowers.tulips.webp",
+    "icon.wed.invitations.rose": "icons/icon.wed.invitations.rose.webp",
+    "icon.wed.invitations.scroll": "icons/icon.wed.invitations.scroll.webp",
+    "icon.wed.invitations.silver": "icons/icon.wed.invitations.silver.webp",
+    "icon.wed.invitations.wax": "icons/icon.wed.invitations.wax.webp",
+    "icon.wed.lights.candles": "icons/icon.wed.lights.candles.webp",
+    "icon.wed.lights.chandeliers": "icons/icon.wed.lights.chandeliers.webp",
+    "icon.wed.lights.fireflies": "icons/icon.wed.lights.fireflies.webp",
+    "icon.wed.lights.lanterns": "icons/icon.wed.lights.lanterns.webp",
+    "icon.wed.menu.family": "icons/icon.wed.menu.family.webp",
+    "icon.wed.menu.friday": "icons/icon.wed.menu.friday.webp",
+    "icon.wed.menu.picnic": "icons/icon.wed.menu.picnic.webp",
+    "icon.wed.menu.tea": "icons/icon.wed.menu.tea.webp",
+    "icon.wed.music.box": "icons/icon.wed.music.box.webp",
+    "icon.wed.music.guitar": "icons/icon.wed.music.guitar.webp",
+    "icon.wed.music.piano": "icons/icon.wed.music.piano.webp",
+    "icon.wed.music.strings": "icons/icon.wed.music.strings.webp",
+    "icon.wed.rings.metal": "icons/icon.wed.rings.metal.webp",
+    "icon.wed.rings.pair": "icons/icon.wed.rings.pair.webp",
+    "icon.wed.rings.silver": "icons/icon.wed.rings.silver.webp",
+    "icon.wed.rings.stone": "icons/icon.wed.rings.stone.webp",
+    "icon.wed.suit.brocade": "icons/icon.wed.suit.brocade.webp",
+    "icon.wed.suit.classic": "icons/icon.wed.suit.classic.webp",
+    "icon.wed.suit.stripes": "icons/icon.wed.suit.stripes.webp",
+    "icon.wed.suit.velvet": "icons/icon.wed.suit.velvet.webp",
+    "icon.wed.tables.long": "icons/icon.wed.tables.long.webp",
+    "icon.wed.tables.low": "icons/icon.wed.tables.low.webp",
+    "icon.wed.tables.round": "icons/icon.wed.tables.round.webp",
+    "icon.wedding_deco_1": "icons/icon.wedding_deco_1.webp",
+    "icon.wedding_deco_2": "icons/icon.wedding_deco_2.webp",
+    "icon.wedding_deco_3": "icons/icon.wedding_deco_3.webp",
+    "icon.wedding_deco_4": "icons/icon.wedding_deco_4.webp",
+    "icon.wedding_deco_5": "icons/icon.wedding_deco_5.webp",
+    "icon.wedding_deco_6": "icons/icon.wedding_deco_6.webp",
+    "icon.wedding_deco_7": "icons/icon.wedding_deco_7.webp",
+    "icon.wedding_deco_8": "icons/icon.wedding_deco_8.webp",
+    "icon.winter_deco_1": "icons/icon.winter_deco_1.webp",
+    "icon.winter_deco_2": "icons/icon.winter_deco_2.webp",
+    "icon.winter_deco_3": "icons/icon.winter_deco_3.webp",
+    "icon.winter_deco_4": "icons/icon.winter_deco_4.webp",
+    "icon.winter_deco_5": "icons/icon.winter_deco_5.webp",
+    "icon.winter_deco_6": "icons/icon.winter_deco_6.webp",
+    "icon.winter_deco_7": "icons/icon.winter_deco_7.webp",
+    "icon.winter_deco_8": "icons/icon.winter_deco_8.webp",
+    "icon.wood": "icons/icon.wood_2.webp",
+    "icon.wood_1": "icons/icon.wood_1.webp",
+    "icon.wood_2": "icons/icon.wood_2.webp",
+    "icon.wood_3": "icons/icon.wood_3.webp",
+    "icon.wood_4": "icons/icon.wood_4.webp",
+    "icon.wood_5": "icons/icon.wood_5.webp",
+    "icon.wood_6": "icons/icon.wood_6.webp",
+    "icon.wood_7": "icons/icon.wood_7.webp",
+    "icon.wood_8": "icons/icon.wood_8.webp",
+    "icon.yarn": "icons/icon.yarn.webp",
+    "piece.match3.crate": "pieces/piece.match3.crate.webp",
+    "piece.match3.gift": "pieces/piece.match3.gift.webp",
+    "piece.merge.art_1": "icons/icon.art_1.webp",
+    "piece.merge.art_2": "icons/icon.art_2.webp",
+    "piece.merge.art_3": "icons/icon.art_3.webp",
+    "piece.merge.art_4": "icons/icon.art_4.webp",
+    "piece.merge.art_5": "icons/icon.art_5.webp",
+    "piece.merge.art_6": "icons/icon.art_6.webp",
+    "piece.merge.art_7": "icons/icon.art_7.webp",
+    "piece.merge.art_8": "icons/icon.art_8.webp",
+    "piece.merge.asia_1": "icons/icon.asia_1.webp",
+    "piece.merge.asia_2": "icons/icon.asia_2.webp",
+    "piece.merge.asia_3": "icons/icon.asia_3.webp",
+    "piece.merge.asia_4": "icons/icon.asia_4.webp",
+    "piece.merge.asia_5": "icons/icon.asia_5.webp",
+    "piece.merge.asia_6": "icons/icon.asia_6.webp",
+    "piece.merge.asia_7": "icons/icon.asia_7.webp",
+    "piece.merge.asia_8": "icons/icon.asia_8.webp",
+    "piece.merge.bakery_1": "icons/icon.bakery_1.webp",
+    "piece.merge.bakery_2": "icons/icon.bakery_2.webp",
+    "piece.merge.bakery_3": "icons/icon.bakery_3.webp",
+    "piece.merge.bakery_4": "icons/icon.bakery_4.webp",
+    "piece.merge.bakery_5": "icons/icon.bakery_5.webp",
+    "piece.merge.bakery_6": "icons/icon.bakery_6.webp",
+    "piece.merge.bakery_7": "icons/icon.bakery_7.webp",
+    "piece.merge.bakery_8": "icons/icon.bakery_8.webp",
+    "piece.merge.bridal_1": "icons/icon.bridal_1.webp",
+    "piece.merge.bridal_2": "icons/icon.bridal_2.webp",
+    "piece.merge.bridal_3": "icons/icon.bridal_3.webp",
+    "piece.merge.bridal_4": "icons/icon.bridal_4.webp",
+    "piece.merge.bridal_5": "icons/icon.bridal_5.webp",
+    "piece.merge.bridal_6": "icons/icon.bridal_6.webp",
+    "piece.merge.bridal_7": "icons/icon.bridal_7.webp",
+    "piece.merge.bridal_8": "icons/icon.bridal_8.webp",
+    "piece.merge.candle_1": "icons/icon.candle_1.webp",
+    "piece.merge.candle_2": "icons/icon.candle_2.webp",
+    "piece.merge.candle_3": "icons/icon.candle_3.webp",
+    "piece.merge.candle_4": "icons/icon.candle_4.webp",
+    "piece.merge.candle_5": "icons/icon.candle_5.webp",
+    "piece.merge.candle_6": "icons/icon.candle_6.webp",
+    "piece.merge.candle_7": "icons/icon.candle_7.webp",
+    "piece.merge.candle_8": "icons/icon.candle_8.webp",
+    "piece.merge.fabric_1": "icons/icon.fabric_1.webp",
+    "piece.merge.fabric_2": "icons/icon.fabric_2.webp",
+    "piece.merge.fabric_3": "icons/icon.fabric_3.webp",
+    "piece.merge.fabric_4": "icons/icon.fabric_4.webp",
+    "piece.merge.fabric_5": "icons/icon.fabric_5.webp",
+    "piece.merge.fabric_6": "icons/icon.fabric_6.webp",
+    "piece.merge.fabric_7": "icons/icon.fabric_7.webp",
+    "piece.merge.fabric_8": "icons/icon.fabric_8.webp",
+    "piece.merge.flower_1": "icons/icon.flower_1.webp",
+    "piece.merge.flower_2": "icons/icon.flower_2.webp",
+    "piece.merge.flower_3": "icons/icon.flower_3.webp",
+    "piece.merge.flower_4": "icons/icon.flower_4.webp",
+    "piece.merge.flower_5": "icons/icon.flower_5.webp",
+    "piece.merge.flower_6": "icons/icon.flower_6.webp",
+    "piece.merge.flower_7": "icons/icon.flower_7.webp",
+    "piece.merge.flower_8": "icons/icon.flower_8.webp",
+    "piece.merge.game_crate": "pieces/piece.merge.game_crate.webp",
+    "piece.merge.game_crate_max": "pieces/piece.merge.game_crate_max.webp",
+    "piece.merge.game_crate_rest": "pieces/piece.merge.game_crate_rest.webp",
+    "piece.merge.hamper": "pieces/piece.merge.hamper.webp",
+    "piece.merge.hamper_max": "pieces/piece.merge.hamper_max.webp",
+    "piece.merge.hamper_rest": "pieces/piece.merge.hamper_rest.webp",
+    "piece.merge.herb_1": "icons/icon.herb_1.webp",
+    "piece.merge.herb_2": "icons/icon.herb_2.webp",
+    "piece.merge.herb_3": "icons/icon.herb_3.webp",
+    "piece.merge.herb_4": "icons/icon.herb_4.webp",
+    "piece.merge.herb_5": "icons/icon.herb_5.webp",
+    "piece.merge.herb_6": "icons/icon.herb_6.webp",
+    "piece.merge.herb_7": "icons/icon.herb_7.webp",
+    "piece.merge.herb_8": "icons/icon.herb_8.webp",
+    "piece.merge.lace_box": "pieces/piece.merge.lace_box.webp",
+    "piece.merge.lace_box_max": "pieces/piece.merge.lace_box_max.webp",
+    "piece.merge.lace_box_rest": "pieces/piece.merge.lace_box_rest.webp",
+    "piece.merge.lamp_1": "icons/icon.lamp_1.webp",
+    "piece.merge.lamp_2": "icons/icon.lamp_2.webp",
+    "piece.merge.lamp_3": "icons/icon.lamp_3.webp",
+    "piece.merge.lamp_4": "icons/icon.lamp_4.webp",
+    "piece.merge.lamp_5": "icons/icon.lamp_5.webp",
+    "piece.merge.lamp_6": "icons/icon.lamp_6.webp",
+    "piece.merge.lamp_7": "icons/icon.lamp_7.webp",
+    "piece.merge.lamp_8": "icons/icon.lamp_8.webp",
+    "piece.merge.lantern_crate": "pieces/piece.merge.lantern_crate.webp",
+    "piece.merge.lantern_crate_max": "pieces/piece.merge.lantern_crate_max.webp",
+    "piece.merge.lantern_crate_rest": "pieces/piece.merge.lantern_crate_rest.webp",
+    "piece.merge.night_trunk": "pieces/piece.merge.night_trunk.webp",
+    "piece.merge.night_trunk_max": "pieces/piece.merge.night_trunk_max.webp",
+    "piece.merge.night_trunk_rest": "pieces/piece.merge.night_trunk_rest.webp",
+    "piece.merge.pencil_case": "pieces/piece.merge.pencil_case.webp",
+    "piece.merge.pencil_case_max": "pieces/piece.merge.pencil_case_max.webp",
+    "piece.merge.pencil_case_rest": "pieces/piece.merge.pencil_case_rest.webp",
+    "piece.merge.pet_1": "icons/icon.pet_1.webp",
+    "piece.merge.pet_2": "icons/icon.pet_2.webp",
+    "piece.merge.pet_3": "icons/icon.pet_3.webp",
+    "piece.merge.pet_4": "icons/icon.pet_4.webp",
+    "piece.merge.pet_5": "icons/icon.pet_5.webp",
+    "piece.merge.pet_6": "icons/icon.pet_6.webp",
+    "piece.merge.pet_7": "icons/icon.pet_7.webp",
+    "piece.merge.pet_8": "icons/icon.pet_8.webp",
+    "piece.merge.pet_basket": "pieces/piece.merge.pet_basket.webp",
+    "piece.merge.pet_basket_max": "pieces/piece.merge.pet_basket_max.webp",
+    "piece.merge.pet_basket_rest": "pieces/piece.merge.pet_basket_rest.webp",
+    "piece.merge.pixel_1": "icons/icon.pixel_1.webp",
+    "piece.merge.pixel_2": "icons/icon.pixel_2.webp",
+    "piece.merge.pixel_3": "icons/icon.pixel_3.webp",
+    "piece.merge.pixel_4": "icons/icon.pixel_4.webp",
+    "piece.merge.pixel_5": "icons/icon.pixel_5.webp",
+    "piece.merge.pixel_6": "icons/icon.pixel_6.webp",
+    "piece.merge.pixel_7": "icons/icon.pixel_7.webp",
+    "piece.merge.pixel_8": "icons/icon.pixel_8.webp",
+    "piece.merge.planter": "pieces/piece.merge.planter.webp",
+    "piece.merge.planter_max": "pieces/piece.merge.planter_max.webp",
+    "piece.merge.planter_rest": "pieces/piece.merge.planter_rest.webp",
+    "piece.merge.ribbon": "pieces/piece.merge.ribbon.webp",
+    "piece.merge.rice_steamer": "pieces/piece.merge.rice_steamer.webp",
+    "piece.merge.rice_steamer_max": "pieces/piece.merge.rice_steamer_max.webp",
+    "piece.merge.rice_steamer_rest": "pieces/piece.merge.rice_steamer_rest.webp",
+    "piece.merge.sewing_box": "pieces/piece.merge.sewing_box.webp",
+    "piece.merge.sewing_box_max": "pieces/piece.merge.sewing_box_max.webp",
+    "piece.merge.sewing_box_rest": "pieces/piece.merge.sewing_box_rest.webp",
+    "piece.merge.stone_1": "icons/icon.stone_1.webp",
+    "piece.merge.stone_2": "icons/icon.stone_2.webp",
+    "piece.merge.stone_3": "icons/icon.stone_3.webp",
+    "piece.merge.stone_4": "icons/icon.stone_4.webp",
+    "piece.merge.stone_5": "icons/icon.stone_5.webp",
+    "piece.merge.stone_6": "icons/icon.stone_6.webp",
+    "piece.merge.stone_7": "icons/icon.stone_7.webp",
+    "piece.merge.stone_8": "icons/icon.stone_8.webp",
+    "piece.merge.surprise_box": "pieces/piece.merge.surprise_box.webp",
+    "piece.merge.surprise_box_max": "pieces/piece.merge.surprise_box_max.webp",
+    "piece.merge.surprise_box_rest": "pieces/piece.merge.surprise_box_rest.webp",
+    "piece.merge.toolbox": "pieces/piece.merge.toolbox.webp",
+    "piece.merge.toolbox_max": "pieces/piece.merge.toolbox_max.webp",
+    "piece.merge.toolbox_rest": "pieces/piece.merge.toolbox_rest.webp",
+    "piece.merge.toy_1": "icons/icon.toy_1.webp",
+    "piece.merge.toy_2": "icons/icon.toy_2.webp",
+    "piece.merge.toy_3": "icons/icon.toy_3.webp",
+    "piece.merge.toy_4": "icons/icon.toy_4.webp",
+    "piece.merge.toy_5": "icons/icon.toy_5.webp",
+    "piece.merge.toy_6": "icons/icon.toy_6.webp",
+    "piece.merge.toy_7": "icons/icon.toy_7.webp",
+    "piece.merge.toy_8": "icons/icon.toy_8.webp",
+    "piece.merge.velvet_1": "icons/icon.velvet_1.webp",
+    "piece.merge.velvet_2": "icons/icon.velvet_2.webp",
+    "piece.merge.velvet_3": "icons/icon.velvet_3.webp",
+    "piece.merge.velvet_4": "icons/icon.velvet_4.webp",
+    "piece.merge.velvet_5": "icons/icon.velvet_5.webp",
+    "piece.merge.velvet_6": "icons/icon.velvet_6.webp",
+    "piece.merge.velvet_7": "icons/icon.velvet_7.webp",
+    "piece.merge.velvet_8": "icons/icon.velvet_8.webp",
+    "piece.merge.wood_1": "icons/icon.wood_1.webp",
+    "piece.merge.wood_2": "icons/icon.wood_2.webp",
+    "piece.merge.wood_3": "icons/icon.wood_3.webp",
+    "piece.merge.wood_4": "icons/icon.wood_4.webp",
+    "piece.merge.wood_5": "icons/icon.wood_5.webp",
+    "piece.merge.wood_6": "icons/icon.wood_6.webp",
+    "piece.merge.wood_7": "icons/icon.wood_7.webp",
+    "piece.merge.wood_8": "icons/icon.wood_8.webp",
+    "portrait.alwaysabunny.happy": "portraits/portrait.alwaysabunny.happy.webp",
+    "portrait.alwaysabunny.laugh": "portraits/portrait.alwaysabunny.laugh.webp",
+    "portrait.alwaysabunny.love": "portraits/portrait.alwaysabunny.love.webp",
+    "portrait.alwaysabunny.neutral": "portraits/portrait.alwaysabunny.neutral.webp",
+    "portrait.alwaysabunny.sad": "portraits/portrait.alwaysabunny.sad.webp",
+    "portrait.alwaysabunny.shy": "portraits/portrait.alwaysabunny.shy.webp",
+    "portrait.alwaysabunny.surprised": "portraits/portrait.alwaysabunny.surprised.webp",
+    "portrait.alwaysabunny.thinking": "portraits/portrait.alwaysabunny.thinking.webp",
+    "portrait.alwaysabunny.worried": "portraits/portrait.alwaysabunny.worried.webp",
+    "portrait.arctic.happy": "portraits/portrait.arctic.happy.webp",
+    "portrait.arctic.laugh": "portraits/portrait.arctic.laugh.webp",
+    "portrait.arctic.love": "portraits/portrait.arctic.love.webp",
+    "portrait.arctic.neutral": "portraits/portrait.arctic.neutral.webp",
+    "portrait.arctic.sad": "portraits/portrait.arctic.sad.webp",
+    "portrait.arctic.shy": "portraits/portrait.arctic.shy.webp",
+    "portrait.arctic.surprised": "portraits/portrait.arctic.surprised.webp",
+    "portrait.arctic.thinking": "portraits/portrait.arctic.thinking.webp",
+    "portrait.arctic.worried": "portraits/portrait.arctic.worried.webp",
+    "portrait.cold.happy": "portraits/portrait.cold.happy.webp",
+    "portrait.cold.laugh": "portraits/portrait.cold.laugh.webp",
+    "portrait.cold.love": "portraits/portrait.cold.love.webp",
+    "portrait.cold.neutral": "portraits/portrait.cold.neutral.webp",
+    "portrait.cold.sad": "portraits/portrait.cold.sad.webp",
+    "portrait.cold.shy": "portraits/portrait.cold.shy.webp",
+    "portrait.cold.surprised": "portraits/portrait.cold.surprised.webp",
+    "portrait.cold.thinking": "portraits/portrait.cold.thinking.webp",
+    "portrait.cold.worried": "portraits/portrait.cold.worried.webp",
+    "portrait.crisman.happy": "portraits/portrait.crisman.happy.webp",
+    "portrait.crisman.laugh": "portraits/portrait.crisman.laugh.webp",
+    "portrait.crisman.love": "portraits/portrait.crisman.love.webp",
+    "portrait.crisman.neutral": "portraits/portrait.crisman.neutral.webp",
+    "portrait.crisman.sad": "portraits/portrait.crisman.sad.webp",
+    "portrait.crisman.shy": "portraits/portrait.crisman.shy.webp",
+    "portrait.crisman.surprised": "portraits/portrait.crisman.surprised.webp",
+    "portrait.crisman.thinking": "portraits/portrait.crisman.thinking.webp",
+    "portrait.crisman.worried": "portraits/portrait.crisman.worried.webp",
+    "portrait.ekko.happy": "portraits/portrait.ekko.happy.webp",
+    "portrait.ekko.laugh": "portraits/portrait.ekko.laugh.webp",
+    "portrait.ekko.love": "portraits/portrait.ekko.love.webp",
+    "portrait.ekko.neutral": "portraits/portrait.ekko.neutral.webp",
+    "portrait.ekko.sad": "portraits/portrait.ekko.sad.webp",
+    "portrait.ekko.shy": "portraits/portrait.ekko.shy.webp",
+    "portrait.ekko.surprised": "portraits/portrait.ekko.surprised.webp",
+    "portrait.ekko.thinking": "portraits/portrait.ekko.thinking.webp",
+    "portrait.ekko.worried": "portraits/portrait.ekko.worried.webp",
+    "portrait.elyse.happy": "portraits/portrait.elyse.happy.webp",
+    "portrait.elyse.laugh": "portraits/portrait.elyse.laugh.webp",
+    "portrait.elyse.love": "portraits/portrait.elyse.love.webp",
+    "portrait.elyse.neutral": "portraits/portrait.elyse.neutral.webp",
+    "portrait.elyse.sad": "portraits/portrait.elyse.sad.webp",
+    "portrait.elyse.shy": "portraits/portrait.elyse.shy.webp",
+    "portrait.elyse.surprised": "portraits/portrait.elyse.surprised.webp",
+    "portrait.elyse.thinking": "portraits/portrait.elyse.thinking.webp",
+    "portrait.elyse.worried": "portraits/portrait.elyse.worried.webp",
+    "portrait.filo.happy": "portraits/portrait.filo.happy.webp",
+    "portrait.filo.laugh": "portraits/portrait.filo.laugh.webp",
+    "portrait.filo.love": "portraits/portrait.filo.love.webp",
+    "portrait.filo.neutral": "portraits/portrait.filo.neutral.webp",
+    "portrait.filo.sad": "portraits/portrait.filo.sad.webp",
+    "portrait.filo.shy": "portraits/portrait.filo.shy.webp",
+    "portrait.filo.surprised": "portraits/portrait.filo.surprised.webp",
+    "portrait.filo.thinking": "portraits/portrait.filo.thinking.webp",
+    "portrait.filo.worried": "portraits/portrait.filo.worried.webp",
+    "portrait.graci.happy": "portraits/portrait.graci.happy.webp",
+    "portrait.graci.laugh": "portraits/portrait.graci.laugh.webp",
+    "portrait.graci.love": "portraits/portrait.graci.love.webp",
+    "portrait.graci.neutral": "portraits/portrait.graci.neutral.webp",
+    "portrait.graci.sad": "portraits/portrait.graci.sad.webp",
+    "portrait.graci.shy": "portraits/portrait.graci.shy.webp",
+    "portrait.graci.surprised": "portraits/portrait.graci.surprised.webp",
+    "portrait.graci.thinking": "portraits/portrait.graci.thinking.webp",
+    "portrait.graci.worried": "portraits/portrait.graci.worried.webp",
+    "portrait.jason.happy": "portraits/portrait.jason.happy.webp",
+    "portrait.jason.laugh": "portraits/portrait.jason.laugh.webp",
+    "portrait.jason.love": "portraits/portrait.jason.love.webp",
+    "portrait.jason.neutral": "portraits/portrait.jason.neutral.webp",
+    "portrait.jason.sad": "portraits/portrait.jason.sad.webp",
+    "portrait.jason.shy": "portraits/portrait.jason.shy.webp",
+    "portrait.jason.surprised": "portraits/portrait.jason.surprised.webp",
+    "portrait.jason.thinking": "portraits/portrait.jason.thinking.webp",
+    "portrait.jason.worried": "portraits/portrait.jason.worried.webp",
+    "portrait.jean.happy": "portraits/portrait.jean.happy.webp",
+    "portrait.jean.laugh": "portraits/portrait.jean.laugh.webp",
+    "portrait.jean.love": "portraits/portrait.jean.love.webp",
+    "portrait.jean.neutral": "portraits/portrait.jean.neutral.webp",
+    "portrait.jean.sad": "portraits/portrait.jean.sad.webp",
+    "portrait.jean.shy": "portraits/portrait.jean.shy.webp",
+    "portrait.jean.surprised": "portraits/portrait.jean.surprised.webp",
+    "portrait.jean.thinking": "portraits/portrait.jean.thinking.webp",
+    "portrait.jean.worried": "portraits/portrait.jean.worried.webp",
+    "portrait.karo.happy": "portraits/portrait.karo.happy.webp",
+    "portrait.karo.laugh": "portraits/portrait.karo.laugh.webp",
+    "portrait.karo.love": "portraits/portrait.karo.love.webp",
+    "portrait.karo.neutral": "portraits/portrait.karo.neutral.webp",
+    "portrait.karo.sad": "portraits/portrait.karo.sad.webp",
+    "portrait.karo.shy": "portraits/portrait.karo.shy.webp",
+    "portrait.karo.surprised": "portraits/portrait.karo.surprised.webp",
+    "portrait.karo.thinking": "portraits/portrait.karo.thinking.webp",
+    "portrait.karo.worried": "portraits/portrait.karo.worried.webp",
+    "portrait.laly.happy": "portraits/portrait.laly.happy.webp",
+    "portrait.laly.laugh": "portraits/portrait.laly.laugh.webp",
+    "portrait.laly.love": "portraits/portrait.laly.love.webp",
+    "portrait.laly.neutral": "portraits/portrait.laly.neutral.webp",
+    "portrait.laly.sad": "portraits/portrait.laly.sad.webp",
+    "portrait.laly.shy": "portraits/portrait.laly.shy.webp",
+    "portrait.laly.surprised": "portraits/portrait.laly.surprised.webp",
+    "portrait.laly.thinking": "portraits/portrait.laly.thinking.webp",
+    "portrait.laly.worried": "portraits/portrait.laly.worried.webp",
+    "portrait.leox.happy": "portraits/portrait.leox.happy.webp",
+    "portrait.leox.laugh": "portraits/portrait.leox.laugh.webp",
+    "portrait.leox.love": "portraits/portrait.leox.love.webp",
+    "portrait.leox.neutral": "portraits/portrait.leox.neutral.webp",
+    "portrait.leox.sad": "portraits/portrait.leox.sad.webp",
+    "portrait.leox.shy": "portraits/portrait.leox.shy.webp",
+    "portrait.leox.surprised": "portraits/portrait.leox.surprised.webp",
+    "portrait.leox.thinking": "portraits/portrait.leox.thinking.webp",
+    "portrait.leox.worried": "portraits/portrait.leox.worried.webp",
+    "portrait.lexx.happy": "portraits/portrait.lexx.happy.webp",
+    "portrait.lexx.laugh": "portraits/portrait.lexx.laugh.webp",
+    "portrait.lexx.love": "portraits/portrait.lexx.love.webp",
+    "portrait.lexx.neutral": "portraits/portrait.lexx.neutral.webp",
+    "portrait.lexx.sad": "portraits/portrait.lexx.sad.webp",
+    "portrait.lexx.shy": "portraits/portrait.lexx.shy.webp",
+    "portrait.lexx.surprised": "portraits/portrait.lexx.surprised.webp",
+    "portrait.lexx.thinking": "portraits/portrait.lexx.thinking.webp",
+    "portrait.lexx.worried": "portraits/portrait.lexx.worried.webp",
+    "portrait.onemaru.happy": "portraits/portrait.onemaru.happy.webp",
+    "portrait.onemaru.laugh": "portraits/portrait.onemaru.laugh.webp",
+    "portrait.onemaru.love": "portraits/portrait.onemaru.love.webp",
+    "portrait.onemaru.neutral": "portraits/portrait.onemaru.neutral.webp",
+    "portrait.onemaru.sad": "portraits/portrait.onemaru.sad.webp",
+    "portrait.onemaru.shy": "portraits/portrait.onemaru.shy.webp",
+    "portrait.onemaru.surprised": "portraits/portrait.onemaru.surprised.webp",
+    "portrait.onemaru.thinking": "portraits/portrait.onemaru.thinking.webp",
+    "portrait.onemaru.worried": "portraits/portrait.onemaru.worried.webp",
+    "portrait.ramastol.happy": "portraits/portrait.ramastol.happy.webp",
+    "portrait.ramastol.laugh": "portraits/portrait.ramastol.laugh.webp",
+    "portrait.ramastol.love": "portraits/portrait.ramastol.love.webp",
+    "portrait.ramastol.neutral": "portraits/portrait.ramastol.neutral.webp",
+    "portrait.ramastol.sad": "portraits/portrait.ramastol.sad.webp",
+    "portrait.ramastol.shy": "portraits/portrait.ramastol.shy.webp",
+    "portrait.ramastol.surprised": "portraits/portrait.ramastol.surprised.webp",
+    "portrait.ramastol.thinking": "portraits/portrait.ramastol.thinking.webp",
+    "portrait.ramastol.worried": "portraits/portrait.ramastol.worried.webp",
+    "portrait.rick.happy": "portraits/portrait.rick.happy.webp",
+    "portrait.rick.laugh": "portraits/portrait.rick.laugh.webp",
+    "portrait.rick.love": "portraits/portrait.rick.love.webp",
+    "portrait.rick.neutral": "portraits/portrait.rick.neutral.webp",
+    "portrait.rick.sad": "portraits/portrait.rick.sad.webp",
+    "portrait.rick.shy": "portraits/portrait.rick.shy.webp",
+    "portrait.rick.surprised": "portraits/portrait.rick.surprised.webp",
+    "portrait.rick.thinking": "portraits/portrait.rick.thinking.webp",
+    "portrait.rick.worried": "portraits/portrait.rick.worried.webp",
+    "portrait.sophie.happy": "portraits/portrait.sophie.happy.webp",
+    "portrait.sophie.laugh": "portraits/portrait.sophie.laugh.webp",
+    "portrait.sophie.love": "portraits/portrait.sophie.love.webp",
+    "portrait.sophie.neutral": "portraits/portrait.sophie.neutral.webp",
+    "portrait.sophie.sad": "portraits/portrait.sophie.sad.webp",
+    "portrait.sophie.shy": "portraits/portrait.sophie.shy.webp",
+    "portrait.sophie.surprised": "portraits/portrait.sophie.surprised.webp",
+    "portrait.sophie.thinking": "portraits/portrait.sophie.thinking.webp",
+    "portrait.sophie.worried": "portraits/portrait.sophie.worried.webp",
+    "portrait.tony.happy": "portraits/portrait.tony.happy.webp",
+    "portrait.tony.laugh": "portraits/portrait.tony.laugh.webp",
+    "portrait.tony.love": "portraits/portrait.tony.love.webp",
+    "portrait.tony.neutral": "portraits/portrait.tony.neutral.webp",
+    "portrait.tony.sad": "portraits/portrait.tony.sad.webp",
+    "portrait.tony.shy": "portraits/portrait.tony.shy.webp",
+    "portrait.tony.surprised": "portraits/portrait.tony.surprised.webp",
+    "portrait.tony.thinking": "portraits/portrait.tony.thinking.webp",
+    "portrait.tony.worried": "portraits/portrait.tony.worried.webp",
+    "portrait.zaphiruz.happy": "portraits/portrait.zaphiruz.happy.webp",
+    "portrait.zaphiruz.laugh": "portraits/portrait.zaphiruz.laugh.webp",
+    "portrait.zaphiruz.love": "portraits/portrait.zaphiruz.love.webp",
+    "portrait.zaphiruz.neutral": "portraits/portrait.zaphiruz.neutral.webp",
+    "portrait.zaphiruz.sad": "portraits/portrait.zaphiruz.sad.webp",
+    "portrait.zaphiruz.shy": "portraits/portrait.zaphiruz.shy.webp",
+    "portrait.zaphiruz.surprised": "portraits/portrait.zaphiruz.surprised.webp",
+    "portrait.zaphiruz.thinking": "portraits/portrait.zaphiruz.thinking.webp",
+    "portrait.zaphiruz.worried": "portraits/portrait.zaphiruz.worried.webp",
+    "portrait.zven.happy": "portraits/portrait.zven.happy.webp",
+    "portrait.zven.laugh": "portraits/portrait.zven.laugh.webp",
+    "portrait.zven.love": "portraits/portrait.zven.love.webp",
+    "portrait.zven.neutral": "portraits/portrait.zven.neutral.webp",
+    "portrait.zven.sad": "portraits/portrait.zven.sad.webp",
+    "portrait.zven.shy": "portraits/portrait.zven.shy.webp",
+    "portrait.zven.surprised": "portraits/portrait.zven.surprised.webp",
+    "portrait.zven.thinking": "portraits/portrait.zven.thinking.webp",
+    "portrait.zven.worried": "portraits/portrait.zven.worried.webp",
+    "tex.gala.alwaysabunny": "textures/tex.gala.alwaysabunny.webp",
+    "tex.gala.arctic": "textures/tex.gala.arctic.webp",
+    "tex.gala.cold": "textures/tex.gala.cold.webp",
+    "tex.gala.crisman": "textures/tex.gala.crisman.webp",
+    "tex.gala.ekko": "textures/tex.gala.ekko.webp",
+    "tex.gala.elyse": "textures/tex.gala.elyse.webp",
+    "tex.gala.filo": "textures/tex.gala.filo.webp",
+    "tex.gala.graci": "textures/tex.gala.graci.webp",
+    "tex.gala.jason": "textures/tex.gala.jason.webp",
+    "tex.gala.jean": "textures/tex.gala.jean.webp",
+    "tex.gala.laly": "textures/tex.gala.laly.webp",
+    "tex.gala.leox": "textures/tex.gala.leox.webp",
+    "tex.gala.lexx": "textures/tex.gala.lexx.webp",
+    "tex.gala.onemaru": "textures/tex.gala.onemaru.webp",
+    "tex.gala.ramastol": "textures/tex.gala.ramastol.webp",
+    "tex.gala.rick": "textures/tex.gala.rick.webp",
+    "tex.gala.zaphiruz": "textures/tex.gala.zaphiruz.webp",
+    "tex.gala.zven": "textures/tex.gala.zven.webp",
+    "tex.goth.alwaysabunny.own": "textures/tex.goth.alwaysabunny.own.webp",
+    "tex.goth.arctic.own": "textures/tex.goth.arctic.own.webp",
+    "tex.goth.cold.own": "textures/tex.goth.cold.own.webp",
+    "tex.goth.crisman.own": "textures/tex.goth.crisman.own.webp",
+    "tex.goth.graci.own": "textures/tex.goth.graci.own.webp",
+    "tex.goth.jason.own": "textures/tex.goth.jason.own.webp",
+    "tex.goth.jean.own": "textures/tex.goth.jean.own.webp",
+    "tex.goth.karo.art_apron": "textures/tex.goth.karo.art_apron.webp",
+    "tex.goth.karo.art_black": "textures/tex.goth.karo.art_black.webp",
+    "tex.goth.karo.art_shirt": "textures/tex.goth.karo.art_shirt.webp",
+    "tex.goth.karo.lace": "textures/tex.goth.karo.lace.webp",
+    "tex.goth.karo.midnight": "textures/tex.goth.karo.midnight.webp",
+    "tex.goth.karo.mt_apron": "textures/tex.goth.karo.mt_apron.webp",
+    "tex.goth.karo.mt_jacket": "textures/tex.goth.karo.mt_jacket.webp",
+    "tex.goth.karo.p2_black": "textures/tex.goth.karo.p2_black.webp",
+    "tex.goth.karo.p2_hoodie": "textures/tex.goth.karo.p2_hoodie.webp",
+    "tex.goth.karo.p2_jacket": "textures/tex.goth.karo.p2_jacket.webp",
+    "tex.goth.karo.stripes": "textures/tex.goth.karo.stripes.webp",
+    "tex.goth.karo.velvet": "textures/tex.goth.karo.velvet.webp",
+    "tex.goth.laly.own": "textures/tex.goth.laly.own.webp",
+    "tex.goth.leox.own": "textures/tex.goth.leox.own.webp",
+    "tex.goth.lexx.own": "textures/tex.goth.lexx.own.webp",
+    "tex.goth.onemaru.own": "textures/tex.goth.onemaru.own.webp",
+    "tex.goth.ramastol.own": "textures/tex.goth.ramastol.own.webp",
+    "tex.goth.rick.own": "textures/tex.goth.rick.own.webp",
+    "tex.goth.sophie.art_smock": "textures/tex.goth.sophie.art_smock.webp",
+    "tex.goth.tony.art_apron": "textures/tex.goth.tony.art_apron.webp",
+    "tex.goth.tony.art_black": "textures/tex.goth.tony.art_black.webp",
+    "tex.goth.tony.art_shirt": "textures/tex.goth.tony.art_shirt.webp",
+    "tex.goth.tony.lace": "textures/tex.goth.tony.lace.webp",
+    "tex.goth.tony.midnight": "textures/tex.goth.tony.midnight.webp",
+    "tex.goth.tony.mt_apron": "textures/tex.goth.tony.mt_apron.webp",
+    "tex.goth.tony.mt_jacket": "textures/tex.goth.tony.mt_jacket.webp",
+    "tex.goth.tony.p2_black": "textures/tex.goth.tony.p2_black.webp",
+    "tex.goth.tony.p2_hoodie": "textures/tex.goth.tony.p2_hoodie.webp",
+    "tex.goth.tony.p2_jacket": "textures/tex.goth.tony.p2_jacket.webp",
+    "tex.goth.tony.stripes": "textures/tex.goth.tony.stripes.webp",
+    "tex.goth.tony.velvet": "textures/tex.goth.tony.velvet.webp",
+    "tex.goth.zaphiruz.own": "textures/tex.goth.zaphiruz.own.webp",
+    "tex.goth.zven.own": "textures/tex.goth.zven.own.webp",
+    "tex.grass": "tex/grass.webp",
+    "tex.path": "tex/path.webp",
+    "tex.pet.cat.1": "textures/tex.pet.cat.1.webp",
+    "tex.pet.cat.2": "textures/tex.pet.cat.2.webp",
+    "tex.pet.cat.3": "textures/tex.pet.cat.3.webp",
+    "tex.pet.cat.4": "textures/tex.pet.cat.4.webp",
+    "tex.pet.dog.1": "textures/tex.pet.dog.1.webp",
+    "tex.pet.dog.2": "textures/tex.pet.dog.2.webp",
+    "tex.pet.dog.3": "textures/tex.pet.dog.3.webp",
+    "tex.pet.dog.4": "textures/tex.pet.dog.4.webp",
+    "tex.studio.wall": "textures/tex.studio.wall.webp",
+    "tex.water": "tex/water.webp",
+    "tex.wed.karo.lace": "textures/tex.wed.karo.lace.webp",
+    "tex.wed.karo.silk": "textures/tex.wed.karo.silk.webp",
+    "tex.wed.karo.velvet": "textures/tex.wed.karo.velvet.webp",
+    "tex.wed.tony.brocade": "textures/tex.wed.tony.brocade.webp",
+    "tex.wed.tony.stripes": "textures/tex.wed.tony.stripes.webp",
+    "tex.wed.tony.velvet": "textures/tex.wed.tony.velvet.webp",
+    "ui.app_icon": "ui/app_icon.webp",
+    "ui.badge": "ui/ui.badge.webp",
+    "ui.badge_gold": "ui/ui.badge_gold.webp",
+    "ui.bar": "ui/ui.bar.webp",
+    "ui.board_frame": "ui/ui.board_frame.webp",
+    "ui.box_locked": "ui/ui.box_locked.webp",
+    "ui.bubble_check": "ui/ui.bubble_check.webp",
+    "ui.bubble_hammer": "ui/ui.bubble_hammer.webp",
+    "ui.bubble_lock": "ui/ui.bubble_lock.webp",
+    "ui.build_card": "ui/ui.build_card.webp",
+    "ui.card_tip": "ui/ui.card_tip.webp",
+    "ui.chain_lock": "ui/ui.chain_lock.webp",
+    "ui.check": "ui/ui.check.webp",
+    "ui.chest_gift": "ui/ui.chest_gift.webp",
+    "ui.coin": "ui/ui.coin.webp",
+    "ui.counter_day": "ui/ui.counter_day.webp",
+    "ui.counter_evening": "ui/ui.counter_evening.webp",
+    "ui.daily_open": "ui/ui.daily_open.webp",
+    "ui.daily_ready": "ui/ui.daily_ready.webp",
+    "ui.daily_wait": "ui/ui.daily_wait.webp",
+    "ui.done_seal": "ui/ui.done_seal.webp",
+    "ui.energy": "ui/ui.energy.webp",
+    "ui.gift": "ui/ui.gift.webp",
+    "ui.gift_open": "ui/ui.gift_open.webp",
+    "ui.gold_frame_rose": "ui/ui.gold_frame_rose.webp",
+    "ui.gold_frame_teal": "ui/ui.gold_frame_teal.webp",
+    "ui.grand_prize": "ui/ui.grand_prize.webp",
+    "ui.heart": "ui/ui.heart.webp",
+    "ui.hourglass": "ui/ui.hourglass.webp",
+    "ui.info": "ui/ui.info.webp",
+    "ui.inner_panel": "ui/ui.inner_panel.webp",
+    "ui.item_panel": "ui/ui.item_panel.webp",
+    "ui.key": "ui/ui.key.webp",
+    "ui.lantern": "ui/ui.lantern.webp",
+    "ui.lantern_off": "ui/ui.lantern_off.webp",
+    "ui.letter": "ui/ui.letter.webp",
+    "ui.life": "ui/ui.life.webp",
+    "ui.moving_box": "ui/ui.moving_box.webp",
+    "ui.moving_box_dusty": "ui/ui.moving_box_dusty.webp",
+    "ui.name_ribbon": "ui/ui.name_ribbon.webp",
+    "ui.order_board": "ui/ui.order_board.webp",
+    "ui.padlock": "ui/ui.padlock.webp",
+    "ui.panel_cream": "ui/ui.panel_cream.webp",
+    "ui.panel_wood": "ui/ui.panel_wood.webp",
+    "ui.path_frame": "ui/ui.path_frame.webp",
+    "ui.plan": "ui/ui.plan.webp",
+    "ui.prize_frame": "ui/ui.prize_frame.webp",
+    "ui.prize_frame_rest": "ui/ui.prize_frame_rest.webp",
+    "ui.recipe_book": "ui/ui.recipe_book.webp",
+    "ui.request_bow": "ui/ui.request_bow.webp",
+    "ui.request_card": "ui/ui.request_card.webp",
+    "ui.request_ready": "ui/ui.request_ready.webp",
+    "ui.ribbon": "ui/ui.ribbon.webp",
+    "ui.scissors": "ui/ui.scissors.webp",
+    "ui.screw_count": "ui/ui.screw_count.webp",
+    "ui.sell": "ui/ui.sell.webp",
+    "ui.sign_up": "ui/ui.sign_up.webp",
+    "ui.star_lamp": "ui/ui.star_lamp.webp",
+    "ui.step_base": "ui/ui.step_base.webp",
+    "ui.step_gift": "ui/ui.step_gift.webp",
+    "ui.step_now": "ui/ui.step_now.webp",
+    "ui.step_rest": "ui/ui.step_rest.webp",
+    "ui.step_shaft": "ui/ui.step_shaft.webp",
+    "ui.step_shaft_gold": "ui/ui.step_shaft_gold.webp",
+    "ui.storage": "ui/ui.storage.webp",
+    "ui.tab_bag": "ui/ui.tab_bag.webp",
+    "ui.tab_chat": "ui/ui.tab_chat.webp",
+    "ui.tab_gifts": "ui/ui.tab_gifts.webp",
+    "ui.tab_puzzles": "ui/ui.tab_puzzles.webp",
+    "ui.tab_town": "ui/ui.tab_town.webp",
+    "ui.title": "ui/title.webp",
+    "ui.title_sign": "ui/ui.title_sign.webp",
+    "ui.tool_broom": "ui/ui.tool_broom.webp",
+    "ui.tool_drill": "ui/ui.tool_drill.webp",
+    "ui.tool_hammer": "ui/ui.tool_hammer.webp",
+    "ui.tool_magnet": "ui/ui.tool_magnet.webp",
+    "ui.town_map": "ui/ui.town_map.webp",
+    "ui.undo": "ui/ui.undo.webp"
+  },
+  "sounds": {},
+  "slices": {
+    "ui.bar": [
+      27,
+      30,
+      27,
+      30
+    ],
+    "ui.board_frame": [
+      46,
+      46,
+      46,
+      46
+    ],
+    "ui.build_card": [
+      58,
+      58,
+      58,
+      58
+    ],
+    "ui.gold_frame_rose": [
+      48,
+      48,
+      48,
+      48
+    ],
+    "ui.gold_frame_teal": [
+      48,
+      48,
+      48,
+      48
+    ],
+    "ui.inner_panel": [
+      44,
+      44,
+      44,
+      44
+    ],
+    "ui.item_panel": [
+      38,
+      38,
+      38,
+      38
+    ],
+    "ui.name_ribbon": [
+      20,
+      62,
+      22,
+      62
+    ],
+    "ui.path_frame": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "ui.prize_frame": [
+      52,
+      52,
+      52,
+      52
+    ],
+    "ui.prize_frame_rest": [
+      52,
+      52,
+      52,
+      52
+    ],
+    "ui.request_card": [
+      38,
+      38,
+      38,
+      38
+    ],
+    "ui.request_ready": [
+      38,
+      38,
+      38,
+      38
+    ]
+  }
+}

@@ -1,0 +1,869 @@
+{
+ "mix": {
+  "music": 0.5,
+  "sfx": 1,
+  "ambience": 0.6,
+  "musicUnderDialogue": 0.35
+ },
+ "sounds": {
+  "music.town": {
+   "file": "music.town.mp3",
+   "loop": true,
+   "seconds": 86.4,
+   "kb": 1351,
+   "peakDb": -5.0,
+   "core": true,
+   "lufs": -18.4,
+   "use": "Town by day in spring, and the fallback"
+  },
+  "music.night": {
+   "file": "music.night.mp3",
+   "loop": true,
+   "seconds": 72.7273,
+   "kb": 1138,
+   "peakDb": -2.4,
+   "core": true,
+   "lufs": -18.4,
+   "use": "Town at night"
+  },
+  "music.house": {
+   "file": "music.house.mp3",
+   "loop": true,
+   "seconds": 89.3023,
+   "kb": 1396,
+   "peakDb": -3.6,
+   "core": true,
+   "lufs": -18.4,
+   "use": "Karo's house and garden, scenes with Sophie"
+  },
+  "music.merge": {
+   "file": "music.merge.mp3",
+   "loop": true,
+   "seconds": 89.3023,
+   "kb": 1396,
+   "peakDb": -1.9,
+   "core": true,
+   "lufs": -18.4,
+   "use": "Merge board"
+  },
+  "music.love": {
+   "file": "music.love.mp3",
+   "loop": true,
+   "seconds": 90.0,
+   "kb": 1407,
+   "peakDb": -4.3,
+   "core": true,
+   "lufs": -18.4,
+   "use": "Karo and Tony's big scenes"
+  },
+  "music.proposal": {
+   "file": "music.proposal.mp3",
+   "loop": true,
+   "seconds": 75.7895,
+   "kb": 1185,
+   "peakDb": -2.9,
+   "core": true,
+   "lufs": -18.4,
+   "use": "The proposal box"
+  },
+  "music.wedding": {
+   "file": "music.wedding.mp3",
+   "loop": true,
+   "seconds": 90.0,
+   "kb": 1407,
+   "peakDb": -3.0,
+   "core": true,
+   "lufs": -17.4,
+   "use": "The wedding and the credits"
+  },
+  "music.unscrew": {
+   "file": "extra/music.unscrew.mp3",
+   "loop": true,
+   "seconds": 73.8461,
+   "kb": 1155,
+   "peakDb": -1.9,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Unscrew puzzles"
+  },
+  "music.town.summer": {
+   "file": "extra/music.town.summer.mp3",
+   "loop": true,
+   "seconds": 77.1429,
+   "kb": 1207,
+   "peakDb": -2.8,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Town by day in summer"
+  },
+  "music.town.autumn": {
+   "file": "extra/music.town.autumn.mp3",
+   "loop": true,
+   "seconds": 87.2727,
+   "kb": 1365,
+   "peakDb": -5.4,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Town by day in autumn"
+  },
+  "music.town.winter": {
+   "file": "extra/music.town.winter.mp3",
+   "loop": true,
+   "seconds": 87.2727,
+   "kb": 1365,
+   "peakDb": -1.9,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Town by day in winter"
+  },
+  "music.shop": {
+   "file": "extra/music.shop.mp3",
+   "loop": true,
+   "seconds": 76.1905,
+   "kb": 1191,
+   "peakDb": -5.0,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Inside Lucky Pop, La Erudita and the other shops"
+  },
+  "music.festival": {
+   "file": "extra/music.festival.mp3",
+   "loop": true,
+   "seconds": 90.0,
+   "kb": 1407,
+   "peakDb": -5.0,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Flower Fair, Winter Market, Friday table"
+  },
+  "music.guardian": {
+   "file": "extra/music.guardian.mp3",
+   "loop": true,
+   "seconds": 80.0,
+   "kb": 1251,
+   "peakDb": -6.0,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Guardian levels and scenes"
+  },
+  "music.riddle": {
+   "file": "extra/music.riddle.mp3",
+   "loop": true,
+   "seconds": 75.7895,
+   "kb": 1185,
+   "peakDb": -2.3,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Z's riddles. From 0:51 it quietly plays Tony's theme"
+  },
+  "music.warm": {
+   "file": "extra/music.warm.mp3",
+   "loop": true,
+   "seconds": 73.8461,
+   "kb": 1155,
+   "peakDb": -3.1,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Friends talking"
+  },
+  "music.shy": {
+   "file": "extra/music.shy.mp3",
+   "loop": true,
+   "seconds": 76.8,
+   "kb": 1201,
+   "peakDb": -4.9,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Funny and shy scenes"
+  },
+  "music.rain": {
+   "file": "extra/music.rain.mp3",
+   "loop": true,
+   "seconds": 82.2857,
+   "kb": 1287,
+   "peakDb": -3.2,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Rain, doubt, missing someone"
+  },
+  "merge.pick": {
+   "file": "merge.pick.mp3",
+   "loop": false,
+   "seconds": 0.1639,
+   "kb": 2,
+   "peakDb": -12.8,
+   "core": true
+  },
+  "merge.drop": {
+   "file": "merge.drop.mp3",
+   "loop": false,
+   "seconds": 0.1958,
+   "kb": 2,
+   "peakDb": -10.5,
+   "core": true
+  },
+  "merge.merge": {
+   "file": "merge.merge.mp3",
+   "loop": false,
+   "seconds": 0.5002,
+   "kb": 5,
+   "peakDb": -13.9,
+   "core": true
+  },
+  "merge.pop": {
+   "file": "merge.pop.mp3",
+   "loop": false,
+   "seconds": 0.352,
+   "kb": 3,
+   "peakDb": -8.7,
+   "core": true
+  },
+  "merge.open": {
+   "file": "merge.open.mp3",
+   "loop": false,
+   "seconds": 1.0211,
+   "kb": 9,
+   "peakDb": -6.9,
+   "core": true
+  },
+  "merge.ready": {
+   "file": "merge.ready.mp3",
+   "loop": false,
+   "seconds": 0.7082,
+   "kb": 6,
+   "peakDb": -15.5,
+   "core": true
+  },
+  "merge.order": {
+   "file": "merge.order.mp3",
+   "loop": false,
+   "seconds": 1.1283,
+   "kb": 9,
+   "peakDb": -7.4,
+   "core": true
+  },
+  "merge.store": {
+   "file": "merge.store.mp3",
+   "loop": false,
+   "seconds": 0.3498,
+   "kb": 3,
+   "peakDb": -14.7,
+   "core": true
+  },
+  "merge.town": {
+   "file": "merge.town.mp3",
+   "loop": false,
+   "seconds": 0.9382,
+   "kb": 8,
+   "peakDb": -14.2,
+   "core": true
+  },
+  "merge.sell": {
+   "file": "merge.sell.mp3",
+   "loop": false,
+   "seconds": 0.5449,
+   "kb": 5,
+   "peakDb": -6.5,
+   "core": true
+  },
+  "merge.undo": {
+   "file": "merge.undo.mp3",
+   "loop": false,
+   "seconds": 0.4455,
+   "kb": 4,
+   "peakDb": -18.5,
+   "core": true
+  },
+  "merge.tidy": {
+   "file": "merge.tidy.mp3",
+   "loop": false,
+   "seconds": 0.6669,
+   "kb": 6,
+   "peakDb": -9.4,
+   "core": true
+  },
+  "merge.energy": {
+   "file": "merge.energy.mp3",
+   "loop": false,
+   "seconds": 0.8912,
+   "kb": 8,
+   "peakDb": -12.7,
+   "core": true
+  },
+  "merge.tap": {
+   "file": "merge.tap.mp3",
+   "loop": false,
+   "seconds": 0.1835,
+   "kb": 2,
+   "peakDb": -10.5,
+   "core": true
+  },
+  "merge.deny": {
+   "file": "merge.deny.mp3",
+   "loop": false,
+   "seconds": 0.3255,
+   "kb": 3,
+   "peakDb": -21.8,
+   "core": true
+  },
+  "unscrew.spin": {
+   "file": "unscrew.spin.mp3",
+   "loop": false,
+   "seconds": 0.2541,
+   "kb": 2,
+   "peakDb": -6.7,
+   "core": true
+  },
+  "unscrew.land": {
+   "file": "unscrew.land.mp3",
+   "loop": false,
+   "seconds": 0.387,
+   "kb": 4,
+   "peakDb": -7.1,
+   "core": true
+  },
+  "unscrew.box": {
+   "file": "unscrew.box.mp3",
+   "loop": false,
+   "seconds": 0.8381,
+   "kb": 7,
+   "peakDb": -8.8,
+   "core": true
+  },
+  "unscrew.part": {
+   "file": "unscrew.part.mp3",
+   "loop": false,
+   "seconds": 0.4557,
+   "kb": 4,
+   "peakDb": -6.3,
+   "core": true
+  },
+  "unscrew.bounce": {
+   "file": "unscrew.bounce.mp3",
+   "loop": false,
+   "seconds": 0.4762,
+   "kb": 4,
+   "peakDb": -12.0,
+   "core": true
+  },
+  "unscrew.blocked": {
+   "file": "unscrew.blocked.mp3",
+   "loop": false,
+   "seconds": 0.277,
+   "kb": 3,
+   "peakDb": -8.0,
+   "core": true
+  },
+  "unscrew.full": {
+   "file": "unscrew.full.mp3",
+   "loop": false,
+   "seconds": 0.7344,
+   "kb": 6,
+   "peakDb": -17.3,
+   "core": true
+  },
+  "unscrew.stuck": {
+   "file": "unscrew.stuck.mp3",
+   "loop": false,
+   "seconds": 1.1233,
+   "kb": 9,
+   "peakDb": -17.3,
+   "core": true
+  },
+  "unscrew.magnet": {
+   "file": "unscrew.magnet.mp3",
+   "loop": false,
+   "seconds": 0.7478,
+   "kb": 6,
+   "peakDb": -10.3,
+   "core": true
+  },
+  "unscrew.undo": {
+   "file": "unscrew.undo.mp3",
+   "loop": false,
+   "seconds": 0.4487,
+   "kb": 4,
+   "peakDb": -7.9,
+   "core": true
+  },
+  "unscrew.slot": {
+   "file": "unscrew.slot.mp3",
+   "loop": false,
+   "seconds": 0.7584,
+   "kb": 7,
+   "peakDb": -8.1,
+   "core": true
+  },
+  "ui.tap": {
+   "file": "ui.tap.mp3",
+   "loop": false,
+   "seconds": 0.1862,
+   "kb": 2,
+   "peakDb": -10.4,
+   "core": true
+  },
+  "unscrew.reveal": {
+   "file": "unscrew.reveal.mp3",
+   "loop": false,
+   "seconds": 1.3151,
+   "kb": 11,
+   "peakDb": -14.1,
+   "core": true
+  },
+  "unscrew.win": {
+   "file": "unscrew.win.mp3",
+   "loop": false,
+   "seconds": 1.4321,
+   "kb": 12,
+   "peakDb": -11.6,
+   "core": true
+  },
+  "unscrew.open": {
+   "file": "unscrew.open.mp3",
+   "loop": false,
+   "seconds": 2.9102,
+   "kb": 23,
+   "peakDb": -10.8,
+   "core": true
+  },
+  "sfx.open": {
+   "file": "sfx.open.mp3",
+   "loop": false,
+   "seconds": 0.3428,
+   "kb": 3,
+   "peakDb": -12.4,
+   "core": true
+  },
+  "sfx.close": {
+   "file": "sfx.close.mp3",
+   "loop": false,
+   "seconds": 0.2686,
+   "kb": 3,
+   "peakDb": -11.4,
+   "core": true
+  },
+  "sfx.claim": {
+   "file": "sfx.claim.mp3",
+   "loop": false,
+   "seconds": 1.0743,
+   "kb": 9,
+   "peakDb": -10.9,
+   "core": true
+  },
+  "sfx.place": {
+   "file": "sfx.place.mp3",
+   "loop": false,
+   "seconds": 0.4376,
+   "kb": 4,
+   "peakDb": -11.4,
+   "core": true
+  },
+  "sfx.build": {
+   "file": "sfx.build.mp3",
+   "loop": false,
+   "seconds": 1.2144,
+   "kb": 10,
+   "peakDb": -7.7,
+   "core": true
+  },
+  "sfx.levelup": {
+   "file": "sfx.levelup.mp3",
+   "loop": false,
+   "seconds": 1.4514,
+   "kb": 12,
+   "peakDb": -11.8,
+   "core": true
+  },
+  "sfx.talk": {
+   "file": "sfx.talk.mp3",
+   "loop": false,
+   "seconds": 0.1388,
+   "kb": 2,
+   "peakDb": -25.1,
+   "core": true
+  },
+  "sfx.win": {
+   "file": "sfx.win.mp3",
+   "loop": false,
+   "seconds": 1.3651,
+   "kb": 11,
+   "peakDb": -9.2,
+   "core": true
+  },
+  "sfx.coin": {
+   "file": "sfx.coin.mp3",
+   "loop": false,
+   "seconds": 0.3613,
+   "kb": 3,
+   "peakDb": -12.8,
+   "core": true
+  },
+  "sfx.lantern": {
+   "file": "sfx.lantern.mp3",
+   "loop": false,
+   "seconds": 1.4426,
+   "kb": 12,
+   "peakDb": -13.1,
+   "core": true
+  },
+  "sfx.message": {
+   "file": "sfx.message.mp3",
+   "loop": false,
+   "seconds": 0.6002,
+   "kb": 5,
+   "peakDb": -12.0,
+   "core": true
+  },
+  "sfx.gift": {
+   "file": "sfx.gift.mp3",
+   "loop": false,
+   "seconds": 1.1247,
+   "kb": 9,
+   "peakDb": -11.5,
+   "core": true
+  },
+  "sfx.heart": {
+   "file": "sfx.heart.mp3",
+   "loop": false,
+   "seconds": 1.1122,
+   "kb": 9,
+   "peakDb": -15.7,
+   "core": true
+  },
+  "sfx.no": {
+   "file": "sfx.no.mp3",
+   "loop": false,
+   "seconds": 0.3616,
+   "kb": 3,
+   "peakDb": -22.8,
+   "core": true
+  },
+  "sfx.chapter": {
+   "file": "sfx.chapter.mp3",
+   "loop": false,
+   "seconds": 3.3564,
+   "kb": 27,
+   "peakDb": -10.3,
+   "core": true
+  },
+  "sfx.yes": {
+   "file": "sfx.yes.mp3",
+   "loop": false,
+   "seconds": 4.366,
+   "kb": 35,
+   "peakDb": -11.1,
+   "core": true
+  },
+  "sfx.meow": {
+   "file": "sfx.meow.mp3",
+   "loop": false,
+   "seconds": 0.8325,
+   "kb": 7,
+   "peakDb": -20.1,
+   "core": true
+  },
+  "amb.day": {
+   "file": "extra/amb.day.mp3",
+   "loop": true,
+   "seconds": 13.0,
+   "kb": 153,
+   "peakDb": -15.1,
+   "core": false
+  },
+  "amb.night": {
+   "file": "extra/amb.night.mp3",
+   "loop": true,
+   "seconds": 10.0,
+   "kb": 118,
+   "peakDb": -20.7,
+   "core": false
+  },
+  "amb.rain": {
+   "file": "extra/amb.rain.mp3",
+   "loop": true,
+   "seconds": 13.0,
+   "kb": 153,
+   "peakDb": -16.0,
+   "core": false
+  },
+  "amb.fire": {
+   "file": "extra/amb.fire.mp3",
+   "loop": true,
+   "seconds": 13.0,
+   "kb": 153,
+   "peakDb": -11.4,
+   "core": false
+  },
+  "merge.cheer": {
+   "file": "merge.cheer.mp3",
+   "loop": false,
+   "seconds": 0.8099,
+   "kb": 7,
+   "peakDb": -8.5,
+   "core": true
+  },
+  "merge.token": {
+   "file": "merge.token.mp3",
+   "loop": false,
+   "seconds": 0.1912,
+   "kb": 2,
+   "peakDb": -14.8,
+   "core": true
+  },
+  "merge.arrive": {
+   "file": "merge.arrive.mp3",
+   "loop": false,
+   "seconds": 0.2835,
+   "kb": 3,
+   "peakDb": -16.9,
+   "core": true
+  },
+  "merge.level": {
+   "file": "merge.level.mp3",
+   "loop": false,
+   "seconds": 1.1044,
+   "kb": 9,
+   "peakDb": -12.6,
+   "core": true
+  },
+  "unscrew.drill": {
+   "file": "unscrew.drill.mp3",
+   "loop": false,
+   "seconds": 0.6951,
+   "kb": 6,
+   "peakDb": -8.5,
+   "core": true
+  },
+  "unscrew.broom": {
+   "file": "unscrew.broom.mp3",
+   "loop": false,
+   "seconds": 0.7637,
+   "kb": 7,
+   "peakDb": -10.1,
+   "core": true
+  },
+  "unscrew.hammer": {
+   "file": "unscrew.hammer.mp3",
+   "loop": false,
+   "seconds": 0.5431,
+   "kb": 5,
+   "peakDb": -7.0,
+   "core": true
+  },
+  "merge.step": {
+   "file": "merge.step.mp3",
+   "loop": false,
+   "seconds": 0.7341,
+   "kb": 6,
+   "peakDb": -15.9,
+   "core": true
+  },
+  "music.first_dance.piano": {
+   "file": "extra/music.first_dance.piano.mp3",
+   "loop": true,
+   "seconds": 88.1633,
+   "kb": 1206,
+   "peakDb": -2.5,
+   "core": false,
+   "lufs": -18.0,
+   "use": "First dance, by the page of the planner"
+  },
+  "music.first_dance.strings": {
+   "file": "extra/music.first_dance.strings.mp3",
+   "loop": true,
+   "seconds": 88.1633,
+   "kb": 1206,
+   "peakDb": -5.0,
+   "core": false,
+   "lufs": -18.0,
+   "use": "First dance, by the page of the planner"
+  },
+  "music.first_dance.guitar": {
+   "file": "extra/music.first_dance.guitar.mp3",
+   "loop": true,
+   "seconds": 88.1633,
+   "kb": 1206,
+   "peakDb": -1.5,
+   "core": false,
+   "lufs": -18.0,
+   "use": "First dance, by the page of the planner"
+  },
+  "music.first_dance.box": {
+   "file": "extra/music.first_dance.box.mp3",
+   "loop": true,
+   "seconds": 88.1633,
+   "kb": 1206,
+   "peakDb": -2.9,
+   "core": false,
+   "lufs": -18.0,
+   "use": "First dance, by the page of the planner"
+  },
+  "sfx.piano": {
+   "file": "sfx.piano.mp3",
+   "loop": false,
+   "seconds": 2.6,
+   "kb": 21,
+   "use": "One piano key, played at five heights"
+  },
+  "music.kitchen": {
+   "file": "extra/music.kitchen.mp3",
+   "loop": false,
+   "seconds": 55.0,
+   "kb": 860,
+   "peakDb": -1.7,
+   "core": false,
+   "lufs": -18.4,
+   "use": "Played by the homemade band"
+  },
+  "band.jars": {
+   "file": "extra/band.jars.mp3",
+   "loop": false,
+   "seconds": 0.901,
+   "kb": 8,
+   "peakDb": -11.3,
+   "core": true
+  },
+  "band.rain": {
+   "file": "extra/band.rain.mp3",
+   "loop": false,
+   "seconds": 1.3709,
+   "kb": 11,
+   "peakDb": -12.8,
+   "core": true
+  },
+  "band.buttons": {
+   "file": "extra/band.buttons.mp3",
+   "loop": false,
+   "seconds": 0.3054,
+   "kb": 3,
+   "peakDb": -6.3,
+   "core": true
+  },
+  "band.guitar": {
+   "file": "extra/band.guitar.mp3",
+   "loop": false,
+   "seconds": 1.1776,
+   "kb": 10,
+   "peakDb": -14.1,
+   "core": true
+  },
+  "band.pots": {
+   "file": "extra/band.pots.mp3",
+   "loop": false,
+   "seconds": 0.6787,
+   "kb": 6,
+   "peakDb": -13.8,
+   "core": true
+  },
+  "band.whistle": {
+   "file": "extra/band.whistle.mp3",
+   "loop": false,
+   "seconds": 1.0616,
+   "kb": 9,
+   "peakDb": -22.5,
+   "core": true
+  },
+  "band.spoons": {
+   "file": "extra/band.spoons.mp3",
+   "loop": false,
+   "seconds": 1.2739,
+   "kb": 10,
+   "peakDb": -15.4,
+   "core": true
+  },
+  "band.piano": {
+   "file": "extra/band.piano.mp3",
+   "loop": false,
+   "seconds": 1.3046,
+   "kb": 11,
+   "peakDb": -17.3,
+   "core": true
+  }
+ },
+ "sceneMusic": {
+  "ch01_s1": "music.house",
+  "ch01_s2": "music.town",
+  "ch01_s3": "music.shy",
+  "ch01_s4": "music.house",
+  "ch01_s5": "music.warm",
+  "ch01_s6": "music.riddle",
+  "ch01_s7": "music.house",
+  "ch02_s1": "music.shop",
+  "ch02_s2": "music.shy",
+  "ch02_s3": "music.shy",
+  "ch02_s4": "music.shop",
+  "ch02_s5": "music.warm",
+  "ch02_s6": "music.shy",
+  "ch02_s7": "music.warm",
+  "ch03_s1": "music.shop",
+  "ch03_s2": "music.shop",
+  "ch03_s3": "music.shy",
+  "ch03_s4": "music.shop",
+  "ch03_s5": "music.riddle",
+  "ch03_s6": "music.guardian",
+  "ch03_s7": "music.warm",
+  "ch04_s1": "music.warm",
+  "ch04_s2": "music.warm",
+  "ch04_s3": "music.shy",
+  "ch04_s4": "music.warm",
+  "ch04_s5": "music.festival",
+  "ch04_s6": "music.festival",
+  "ch04_s7": "music.warm",
+  "ch05_s1": "music.warm",
+  "ch05_s2": "music.warm",
+  "ch05_s3": "music.warm",
+  "ch05_s4": "music.rain",
+  "ch05_s5": "music.rain",
+  "ch05_s6": "music.guardian",
+  "ch05_s7": "music.warm",
+  "ch06_s1": "music.guardian",
+  "ch06_s2": "music.guardian",
+  "ch06_s3": "music.warm",
+  "ch06_s4": "music.riddle",
+  "ch06_s5": "music.shop",
+  "ch06_s6": "music.guardian",
+  "ch06_s7": "music.riddle",
+  "ch07_s1": "music.riddle",
+  "ch07_s2": "music.festival",
+  "ch07_s3": "music.warm",
+  "ch07_s4": "music.shy",
+  "ch07_s5": "music.guardian",
+  "ch07_s6": "music.love",
+  "ch07_s7": "music.love",
+  "ch08_s1": "music.love",
+  "ch08_s2": "music.festival",
+  "ch08_s3": "music.shy",
+  "ch08_s4": "music.shy",
+  "ch08_s5": "music.guardian",
+  "ch08_s6": "music.love",
+  "ch08_s7": "music.house",
+  "ch09_s1": "music.shy",
+  "ch09_s2": "music.love",
+  "ch09_s3": "music.shy",
+  "ch09_s4": "music.shop",
+  "ch09_s5": "music.love",
+  "ch09_s6": "music.warm",
+  "ch09_s7": "music.love",
+  "ch10_s1": "music.house",
+  "ch10_s2": "music.house",
+  "ch10_s3": "music.rain",
+  "ch10_s4": "music.warm",
+  "ch10_s5": "music.rain",
+  "ch10_s6": "music.guardian",
+  "ch10_s7": "music.festival",
+  "ch11_s1": "music.warm",
+  "ch11_s2": "music.shy",
+  "ch11_s3": "music.shy",
+  "ch11_s4": "music.shy",
+  "ch11_s5": "music.guardian",
+  "ch11_s6": "music.proposal",
+  "ch11_s7": "music.love",
+  "ch12_s1": "music.warm",
+  "ch12_s2": "music.shop",
+  "ch12_s3": "music.house",
+  "ch12_s4": "music.guardian",
+  "ch12_s5": "music.love",
+  "ch12_s6": "music.wedding",
+  "ch12_s7": "music.festival"
+ }
+}
